@@ -2192,6 +2192,9 @@
         }
       }
     },
+    "GitHub": {
+      "shouldTranslate": false
+    },
     "Good": {
       "localizations": {
         "de": {
@@ -3479,6 +3482,9 @@
       }
     },
     "Netfang": {
+      "shouldTranslate": false
+    },
+    "Netfang %@": {
       "shouldTranslate": false
     },
     "Netfang checks which services the device offers and picks the best way to measure.": {

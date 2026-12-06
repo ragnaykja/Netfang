@@ -84,21 +84,44 @@ private struct SidebarRow: View {
 private struct SidebarStatusFooter: View {
     @Environment(AppEnvironment.self) private var environment
 
+    static let projectURL = URL(string: "https://github.com/ragnaykja/Netfang")!
+
+    /// Version from the app bundle (e.g. "0.2"); empty when running without an Info.plist.
+    static var versionText: String {
+        Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? ""
+    }
+
     var body: some View {
         let primary = environment.network.primary
-        HStack(spacing: 8) {
-            Image(systemName: primary?.connectionType.symbolName ?? "network.slash")
-                .foregroundStyle(primary == nil ? Color.secondary : Color.green)
-            VStack(alignment: .leading, spacing: 1) {
-                Text(primary.map { "\($0.displayName) (\($0.name))" } ?? String(localized: "No connection"))
-                    .font(.caption.weight(.medium))
-                    .lineLimit(1)
-                Text(primary?.preferredAddress ?? "–")
-                    .font(.caption2.monospaced())
-                    .foregroundStyle(.secondary)
-                    .lineLimit(1)
+        VStack(alignment: .leading, spacing: 8) {
+            HStack(spacing: 8) {
+                Image(systemName: primary?.connectionType.symbolName ?? "network.slash")
+                    .foregroundStyle(primary == nil ? Color.secondary : Color.green)
+                VStack(alignment: .leading, spacing: 1) {
+                    Text(primary.map { "\($0.displayName) (\($0.name))" } ?? String(localized: "No connection"))
+                        .font(.caption.weight(.medium))
+                        .lineLimit(1)
+                    Text(primary?.preferredAddress ?? "–")
+                        .font(.caption2.monospaced())
+                        .foregroundStyle(.secondary)
+                        .lineLimit(1)
+                }
+                Spacer(minLength: 0)
             }
-            Spacer(minLength: 0)
+
+            Divider()
+
+            HStack(spacing: 4) {
+                Text(Self.versionText.isEmpty ? "Netfang" : "Netfang \(Self.versionText)")
+                Text(verbatim: "·")
+                Link("GitHub", destination: Self.projectURL)
+                    .buttonStyle(.plain)
+                    .help(Self.projectURL.absoluteString)
+                Spacer(minLength: 0)
+            }
+            .font(.caption2)
+            .foregroundStyle(.tertiary)
+            .lineLimit(1)
         }
         .padding(.horizontal, 14)
         .padding(.vertical, 10)
