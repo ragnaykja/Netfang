@@ -1,0 +1,13 @@
+# Build output
+/build/
+/.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+
+# iperf3 is built from source by Scripts/build-iperf3.sh (only the folder is kept)
+/Vendor/iperf3/*
+!/Vendor/iperf3/.gitkeep
+
+.DS_Store

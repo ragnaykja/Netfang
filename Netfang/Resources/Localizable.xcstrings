@@ -1,0 +1,6419 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "": {
+      "shouldTranslate": false
+    },
+    " (during speed test)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " (während des Speedtests)"
+          }
+        }
+      }
+    },
+    "% of the first test": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "% des ersten Tests"
+          }
+        }
+      }
+    },
+    "%@ #%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ #%2$lld"
+          }
+        }
+      },
+      "shouldTranslate": false
+    },
+    "%@ %@ %% below the first measurement (%@ instead of %@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ %2$@ %% unter der ersten Messung (%3$@ statt %4$@)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ %2$@ %% below the first measurement (%3$@ instead of %4$@)"
+          }
+        }
+      }
+    },
+    "%@ (%@)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ (%2$@)"
+          }
+        }
+      },
+      "shouldTranslate": false
+    },
+    "%@ (moving avg. %lld)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ (gleitender Ø %2$lld)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ (moving avg. %2$lld)"
+          }
+        }
+      }
+    },
+    "%@ / %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ / %2$@"
+          }
+        }
+      },
+      "shouldTranslate": false
+    },
+    "%@ Mbit/s target": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ziel %@ Mbit/s"
+          }
+        }
+      }
+    },
+    "%@ could not be reached. Check the address, the network connection and whether a firewall blocks port %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ ist nicht erreichbar. Prüfe die Adresse, die Netzwerkverbindung und ob eine Firewall Port %2$@ blockiert."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ could not be reached. Check the address, the network connection and whether a firewall blocks port %2$@."
+          }
+        }
+      }
+    },
+    "%@ failed: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ fehlgeschlagen: %2$@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ failed: %2$@"
+          }
+        }
+      }
+    },
+    "%@ free": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ frei"
+          }
+        }
+      }
+    },
+    "%@ in %@ s": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ in %2$@ s"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ in %2$@ s"
+          }
+        }
+      }
+    },
+    "%@ remaining": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "noch %@"
+          }
+        }
+      }
+    },
+    "%@ s": {
+      "shouldTranslate": false
+    },
+    "%@ to %@ every 2 s while the dashboard is visible": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ zu %2$@ alle 2 s, solange das Dashboard sichtbar ist"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ to %2$@ every 2 s while the dashboard is visible"
+          }
+        }
+      }
+    },
+    "%@ · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ · %2$@"
+          }
+        }
+      },
+      "shouldTranslate": false
+    },
+    "%@ · %@ · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ · %2$@ · %3$@"
+          }
+        }
+      },
+      "shouldTranslate": false
+    },
+    "%@ · %@ · %lld×": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ · %2$@ · %3$lld×"
+          }
+        }
+      },
+      "shouldTranslate": false
+    },
+    "%@ · %@:%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ · %2$@:%3$lld"
+          }
+        }
+      },
+      "shouldTranslate": false
+    },
+    "%@ – %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ – %2$@"
+          }
+        }
+      },
+      "shouldTranslate": false
+    },
+    "%@ – %@ (%@)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ – %2$@ (%3$@)"
+          }
+        }
+      },
+      "shouldTranslate": false
+    },
+    "%@: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@: %2$@"
+          }
+        }
+      },
+      "shouldTranslate": false
+    },
+    "%@:%@ answers – you can start a speed test now.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@:%2$@ antwortet – du kannst jetzt einen Speedtest starten."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@:%2$@ answers – you can start a speed test now."
+          }
+        }
+      }
+    },
+    "%lld": {
+      "shouldTranslate": false
+    },
+    "%lld dBm": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld dBm"
+          }
+        }
+      }
+    },
+    "%lld devices": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Geräte"
+          }
+        }
+      }
+    },
+    "%lld manufacturers imported.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Hersteller importiert."
+          }
+        }
+      }
+    },
+    "%lld of %lld measurements": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld von %2$lld Messungen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld of %2$lld measurements"
+          }
+        }
+      }
+    },
+    "%lld points": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Punkte"
+          }
+        }
+      }
+    },
+    "%lld probe(s) lost": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Probe(s) verloren"
+          }
+        }
+      }
+    },
+    "%lld s": {
+      "shouldTranslate": false
+    },
+    "%lld stream(s)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Stream(s)"
+          }
+        }
+      }
+    },
+    "%lld streams": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Streams"
+          }
+        }
+      }
+    },
+    "%lld test file(s) removed – only files created by Netfang were deleted.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Testdatei(en) entfernt – es wurden nur von Netfang erstellte Dateien gelöscht."
+          }
+        }
+      }
+    },
+    "/opt/homebrew/bin/iperf3": {
+      "shouldTranslate": false
+    },
+    "1. Choose platform": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1. Plattform wählen"
+          }
+        }
+      }
+    },
+    "192.168.1.10 / nas.local": {
+      "shouldTranslate": false
+    },
+    "2. Set up the server – %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2. Server einrichten – %@"
+          }
+        }
+      }
+    },
+    "3. Check the connection": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3. Verbindung prüfen"
+          }
+        }
+      }
+    },
+    "4 parallel streams": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4 parallele Streams"
+          }
+        }
+      }
+    },
+    "ARP table": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ARP-Tabelle"
+          }
+        }
+      }
+    },
+    "Access point": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Access Point"
+          }
+        }
+      }
+    },
+    "Active connection": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktive Verbindung"
+          }
+        }
+      }
+    },
+    "Active interface": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktive Schnittstelle"
+          }
+        }
+      }
+    },
+    "Active speed tests": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktive Speedtests"
+          }
+        }
+      }
+    },
+    "Add": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hinzufügen"
+          }
+        }
+      }
+    },
+    "Add a device to see its latency here.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Füge ein Gerät hinzu, um hier seine Latenz zu sehen."
+          }
+        }
+      }
+    },
+    "Add a note, e.g. \"after replacing the switch\"": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notiz hinzufügen, z. B. „nach Tausch des Switches“"
+          }
+        }
+      }
+    },
+    "Add device": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gerät hinzufügen"
+          }
+        }
+      }
+    },
+    "Add manually": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manuell hinzufügen"
+          }
+        }
+      }
+    },
+    "Add to favorites": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zu Favoriten hinzufügen"
+          }
+        }
+      }
+    },
+    "Added": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hinzugefügt"
+          }
+        }
+      }
+    },
+    "All": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle"
+          }
+        }
+      }
+    },
+    "All connections": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Verbindungen"
+          }
+        }
+      }
+    },
+    "All data stays on this Mac. Netfang uses no cloud services and no telemetry.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Daten bleiben auf diesem Mac. Netfang nutzt keine Cloud-Dienste und keine Telemetrie."
+          }
+        }
+      }
+    },
+    "All interfaces": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Schnittstellen"
+          }
+        }
+      }
+    },
+    "All results": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Ergebnisse"
+          }
+        }
+      }
+    },
+    "All time": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesamter Zeitraum"
+          }
+        }
+      }
+    },
+    "All types": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Typen"
+          }
+        }
+      }
+    },
+    "All units are decimal (1 Mbit/s = 1,000,000 bit/s), like iperf3. The moving average is an optional extra line – measured values are never smoothed.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Einheiten sind dezimal (1 Mbit/s = 1.000.000 bit/s), wie bei iperf3. Der gleitende Durchschnitt ist eine optionale Zusatzlinie – Messwerte werden nie geglättet."
+          }
+        }
+      }
+    },
+    "Allow TCP and UDP port %lld in the QTS/QuTS firewall if enabled.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erlaube TCP- und UDP-Port %lld in der QTS/QuTS-Firewall, falls aktiv."
+          }
+        }
+      }
+    },
+    "Allow the port in the Windows firewall (PowerShell as administrator):": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Port in der Windows-Firewall freigeben (PowerShell als Administrator):"
+          }
+        }
+      }
+    },
+    "Alternative via SSH (if enabled), as administrator:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternativ per SSH (falls aktiviert), als Administrator:"
+          }
+        }
+      }
+    },
+    "Alternatively install iperf3 with Homebrew:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternativ iperf3 mit Homebrew installieren:"
+          }
+        }
+      }
+    },
+    "Analyze": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auswerten"
+          }
+        }
+      }
+    },
+    "Announce via Bonjour": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Über Bonjour ankündigen"
+          }
+        }
+      }
+    },
+    "Announces the server as _iperf3._tcp so other Netfang installations find it automatically.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kündigt den Server als _iperf3._tcp an, damit andere Netfang-Installationen ihn automatisch finden."
+          }
+        }
+      }
+    },
+    "Any status": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeder Status"
+          }
+        }
+      }
+    },
+    "Arch Linux:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arch Linux:"
+          }
+        }
+      }
+    },
+    "Automatic": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatisch"
+          }
+        }
+      }
+    },
+    "Automatic (system routing)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatisch (System-Routing)"
+          }
+        }
+      }
+    },
+    "Automatic y-axis scaling": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatische Skalierung der Y-Achse"
+          }
+        }
+      }
+    },
+    "Available at the end of the test": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verfügbar am Ende des Tests"
+          }
+        }
+      }
+    },
+    "Average": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durchschnitt"
+          }
+        }
+      }
+    },
+    "Average download (receiver)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ø Download (Empfänger)"
+          }
+        }
+      }
+    },
+    "Average line": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durchschnittslinie"
+          }
+        }
+      }
+    },
+    "Average speed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ø Geschwindigkeit"
+          }
+        }
+      }
+    },
+    "Average upload (receiver)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ø Upload (Empfänger)"
+          }
+        }
+      }
+    },
+    "Bidirectional": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bidirektional"
+          }
+        }
+      }
+    },
+    "Bonjour name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bonjour-Name"
+          }
+        }
+      }
+    },
+    "Bonjour/mDNS and the ARP table are always used. The subnet scan additionally sends one ICMP echo to every address of the local subnet so that devices without Bonjour are found.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bonjour/mDNS und die ARP-Tabelle werden immer genutzt. Der Subnetz-Scan sendet zusätzlich ein ICMP-Echo an jede Adresse des lokalen Subnetzes, damit auch Geräte ohne Bonjour gefunden werden."
+          }
+        }
+      }
+    },
+    "Built-in table (%lld entries)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integrierte Tabelle (%lld Einträge)"
+          }
+        }
+      }
+    },
+    "Bundled with Netfang": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Netfang enthalten"
+          }
+        }
+      }
+    },
+    "Bypass local cache (F_NOCACHE)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokalen Cache umgehen (F_NOCACHE)"
+          }
+        }
+      }
+    },
+    "CPU load (local / remote)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CPU-Last (lokal / entfernt)"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abbrechen"
+          }
+        }
+      }
+    },
+    "Cancel Speed Test": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speedtest abbrechen"
+          }
+        }
+      }
+    },
+    "Cancel the measurement (⌘.)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messung abbrechen (⌘.)"
+          }
+        }
+      }
+    },
+    "Cancelled": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abgebrochen"
+          }
+        }
+      }
+    },
+    "Cellular": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mobilfunk"
+          }
+        }
+      }
+    },
+    "Change from 1. to 2.: %@%@ %%": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veränderung von 1. zu 2.: %1$@%2$@ %%"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Change from 1. to 2.: %1$@%2$@ %%"
+          }
+        }
+      }
+    },
+    "Channel": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanal"
+          }
+        }
+      }
+    },
+    "Chart as PNG …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagramm als PNG …"
+          }
+        }
+      }
+    },
+    "Check": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prüfen"
+          }
+        }
+      }
+    },
+    "Check all": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle prüfen"
+          }
+        }
+      }
+    },
+    "Check reachability and iPerf3 server of all devices": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erreichbarkeit und iPerf3-Server aller Geräte prüfen"
+          }
+        }
+      }
+    },
+    "Check status": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status prüfen"
+          }
+        }
+      }
+    },
+    "Check the device first": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gerät zuerst prüfen"
+          }
+        }
+      }
+    },
+    "Checking iPerf3 server and measuring idle latency …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prüfe iPerf3-Server und messe Ruhe-Latenz …"
+          }
+        }
+      }
+    },
+    "Choose": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auswählen"
+          }
+        }
+      }
+    },
+    "Choose a folder on a network drive in which Netfang may create temporary test files.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle einen Ordner auf einem Netzlaufwerk, in dem Netfang temporäre Testdateien anlegen darf."
+          }
+        }
+      }
+    },
+    "Choose a target device with a running iPerf3 server and start the test. Values appear in real time.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle ein Zielgerät mit laufendem iPerf3-Server und starte den Test. Die Werte erscheinen in Echtzeit."
+          }
+        }
+      }
+    },
+    "Choose folder …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordner wählen …"
+          }
+        }
+      }
+    },
+    "Choose the IEEE MA-L registry (oui.csv) you downloaded from standards-oui.ieee.org.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle das von standards-oui.ieee.org heruntergeladene IEEE-MA-L-Register (oui.csv)."
+          }
+        }
+      }
+    },
+    "Choose …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auswählen …"
+          }
+        }
+      }
+    },
+    "Clear": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leeren"
+          }
+        }
+      }
+    },
+    "Client": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Client"
+          }
+        }
+      }
+    },
+    "Command": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Befehl"
+          }
+        }
+      }
+    },
+    "Compare": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vergleichen"
+          }
+        }
+      }
+    },
+    "Comparison of %lld measurements": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vergleich von %lld Messungen"
+          }
+        }
+      }
+    },
+    "Complete as JSON …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vollständig als JSON …"
+          }
+        }
+      }
+    },
+    "Completed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abgeschlossen"
+          }
+        }
+      }
+    },
+    "Computer name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Computername"
+          }
+        }
+      }
+    },
+    "Configuration": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konfiguration"
+          }
+        }
+      }
+    },
+    "Connect a share in the Finder first (Go ▸ Connect to Server…, e.g. smb://nas.local/share).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbinde zuerst eine Freigabe im Finder (Gehe zu ▸ Mit Server verbinden …, z. B. smb://nas.local/freigabe)."
+          }
+        }
+      }
+    },
+    "Connected via cable – Wi-Fi values such as signal strength, band and channel do not apply.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per Kabel verbunden – WLAN-Werte wie Signalstärke, Band und Kanal entfallen."
+          }
+        }
+      }
+    },
+    "Connection": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbindung"
+          }
+        }
+      }
+    },
+    "Connection drops": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbindungsabbrüche"
+          }
+        }
+      }
+    },
+    "Connection information": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbindungsinformationen"
+          }
+        }
+      }
+    },
+    "Connection lost": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbindung verloren"
+          }
+        }
+      }
+    },
+    "Connection lost – no answer for %lld consecutive probes": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbindung verloren – keine Antwort auf %lld aufeinanderfolgende Proben"
+          }
+        }
+      }
+    },
+    "Connection restored": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbindung wiederhergestellt"
+          }
+        }
+      }
+    },
+    "Connection restored after about %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbindung nach etwa %@ wiederhergestellt"
+          }
+        }
+      }
+    },
+    "Connection type": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbindungsart"
+          }
+        }
+      }
+    },
+    "Container Station ▸ Applications ▸ Create, paste this docker-compose.yml and create the application:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Container Station ▸ Anwendungen ▸ Erstellen, diese docker-compose.yml einfügen und die Anwendung erstellen:"
+          }
+        }
+      }
+    },
+    "Copy": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopieren"
+          }
+        }
+      }
+    },
+    "Create a project under Container Manager ▸ Project ▸ Create, choose a folder and paste this docker-compose.yml:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lege unter Container Manager ▸ Projekt ▸ Erstellen ein Projekt an, wähle einen Ordner und füge diese docker-compose.yml ein:"
+          }
+        }
+      }
+    },
+    "Creating the test file": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anlegen der Testdatei"
+          }
+        }
+      }
+    },
+    "Current": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuell"
+          }
+        }
+      }
+    },
+    "Current Wi-Fi transmit rate": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuelle WLAN-Senderate"
+          }
+        }
+      }
+    },
+    "Current download": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktueller Download"
+          }
+        }
+      }
+    },
+    "Current latency": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuelle Latenz"
+          }
+        }
+      }
+    },
+    "Current upload": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktueller Upload"
+          }
+        }
+      }
+    },
+    "Custom": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Benutzerdefiniert"
+          }
+        }
+      }
+    },
+    "Custom path": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eigener Pfad"
+          }
+        }
+      }
+    },
+    "Custom path (optional)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eigener Pfad (optional)"
+          }
+        }
+      }
+    },
+    "DNS servers": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DNS-Server"
+          }
+        }
+      }
+    },
+    "Dashboard": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dashboard"
+          }
+        }
+      }
+    },
+    "Data": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daten"
+          }
+        }
+      }
+    },
+    "Date": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datum"
+          }
+        }
+      }
+    },
+    "Default gateway": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standard-Gateway"
+          }
+        }
+      }
+    },
+    "Default iPerf3 port": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standard-iPerf3-Port"
+          }
+        }
+      }
+    },
+    "Default profile": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standardprofil"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Löschen"
+          }
+        }
+      }
+    },
+    "Delete %lld device(s)?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Gerät(e) löschen?"
+          }
+        }
+      }
+    },
+    "Delete %lld measurement(s)?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Messung(en) löschen?"
+          }
+        }
+      }
+    },
+    "Delete all": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle löschen"
+          }
+        }
+      }
+    },
+    "Delete all results …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Ergebnisse löschen …"
+          }
+        }
+      }
+    },
+    "Delete all saved results?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle gespeicherten Ergebnisse löschen?"
+          }
+        }
+      }
+    },
+    "Delete …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Löschen …"
+          }
+        }
+      }
+    },
+    "Description": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beschreibung"
+          }
+        }
+      }
+    },
+    "Details": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Details"
+          }
+        }
+      }
+    },
+    "Determining host names and services …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ermittle Hostnamen und Dienste …"
+          }
+        }
+      }
+    },
+    "Device discovery": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geräteerkennung"
+          }
+        }
+      }
+    },
+    "Device type": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gerätetyp"
+          }
+        }
+      }
+    },
+    "Devices are kept. This cannot be undone.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geräte bleiben erhalten. Dies kann nicht rückgängig gemacht werden."
+          }
+        }
+      }
+    },
+    "Different measurement methods": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unterschiedliche Messmethoden"
+          }
+        }
+      }
+    },
+    "Direction": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Richtung"
+          }
+        }
+      }
+    },
+    "Discover devices via Bonjour/mDNS, the ARP table and optionally a subnet scan": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geräte über Bonjour/mDNS, die ARP-Tabelle und optional einen Subnetz-Scan finden"
+          }
+        }
+      }
+    },
+    "Discovery": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erkennung"
+          }
+        }
+      }
+    },
+    "Display": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anzeige"
+          }
+        }
+      }
+    },
+    "Display paused – the measurement continues in the background.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anzeige pausiert – die Messung läuft im Hintergrund weiter."
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fertig"
+          }
+        }
+      }
+    },
+    "Download": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download"
+          }
+        }
+      }
+    },
+    "Download / Read": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download / Lesen"
+          }
+        }
+      }
+    },
+    "Download direction": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download-Richtung"
+          }
+        }
+      }
+    },
+    "Download from this Mac": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download von diesem Mac"
+          }
+        }
+      }
+    },
+    "Download the official Windows build of iperf3 (linked from iperf.fr / github.com/esnet/iperf) or install it with winget or Chocolatey:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lade den offiziellen Windows-Build von iperf3 herunter (verlinkt auf iperf.fr / github.com/esnet/iperf) oder installiere ihn mit winget oder Chocolatey:"
+          }
+        }
+      }
+    },
+    "Drop below": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einbruch unter"
+          }
+        }
+      }
+    },
+    "Duration": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dauer"
+          }
+        }
+      }
+    },
+    "Duration: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dauer: %@"
+          }
+        }
+      }
+    },
+    "Easiest: install Netfang on the other Mac and start the integrated server under “iPerf3 Server”.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Am einfachsten: Installiere Netfang auf dem anderen Mac und starte dort den integrierten Server unter „iPerf3-Server“."
+          }
+        }
+      }
+    },
+    "Edit": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bearbeiten"
+          }
+        }
+      }
+    },
+    "Edit …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bearbeiten …"
+          }
+        }
+      }
+    },
+    "Elapsed time": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verstrichene Zeit"
+          }
+        }
+      }
+    },
+    "Empty": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leer"
+          }
+        }
+      }
+    },
+    "Energy": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Energie"
+          }
+        }
+      }
+    },
+    "Enter address …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adresse eingeben …"
+          }
+        }
+      }
+    },
+    "Equivalent terminal command": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entsprechender Terminal-Befehl"
+          }
+        }
+      }
+    },
+    "Errors and warnings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehler und Warnungen"
+          }
+        }
+      }
+    },
+    "Ethernet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ethernet"
+          }
+        }
+      }
+    },
+    "Event log": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ereignisprotokoll"
+          }
+        }
+      }
+    },
+    "Events": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ereignisse"
+          }
+        }
+      }
+    },
+    "Excellent": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgezeichnet"
+          }
+        }
+      }
+    },
+    "Excludes the first seconds (TCP slow start) from the statistics (iperf3 -O).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schließt die ersten Sekunden (TCP-Slow-Start) aus der Statistik aus (iperf3 -O)."
+          }
+        }
+      }
+    },
+    "Export": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportieren"
+          }
+        }
+      }
+    },
+    "Export chart as PNG …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagramm als PNG exportieren …"
+          }
+        }
+      }
+    },
+    "Exports the selected measurements, or all filtered ones if none is selected": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportiert die ausgewählten Messungen oder alle gefilterten, wenn keine ausgewählt ist"
+          }
+        }
+      }
+    },
+    "Extended test": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erweiterter Test"
+          }
+        }
+      }
+    },
+    "Failed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "Fair": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mittel"
+          }
+        }
+      }
+    },
+    "Favorite": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favorit"
+          }
+        }
+      }
+    },
+    "Fedora/RHEL:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fedora/RHEL:"
+          }
+        }
+      }
+    },
+    "Fewer options": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weniger Optionen"
+          }
+        }
+      }
+    },
+    "File Transfer (SMB)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dateiübertragung (SMB)"
+          }
+        }
+      }
+    },
+    "File size": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dateigröße"
+          }
+        }
+      }
+    },
+    "File transfer · %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dateiübertragung · %@"
+          }
+        }
+      }
+    },
+    "Finished": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beendet"
+          }
+        }
+      }
+    },
+    "Finished measurements are stored here automatically.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abgeschlossene Messungen werden hier automatisch gespeichert."
+          }
+        }
+      }
+    },
+    "Flushing (fsync)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schreibe zurück (fsync)"
+          }
+        }
+      }
+    },
+    "For saved devices the port of the device is used.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bei gespeicherten Geräten wird der Port des Geräts verwendet."
+          }
+        }
+      }
+    },
+    "For speed tests, iperf3 must run in server mode on the device you measure against. Netfang does not install software on other devices – follow the instructions for your platform and then check the connection.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Für Speedtests muss iperf3 im Servermodus auf dem Gerät laufen, gegen das du misst. Netfang installiert keine Software auf anderen Geräten – folge der Anleitung für deine Plattform und prüfe danach die Verbindung."
+          }
+        }
+      }
+    },
+    "Freely configurable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frei konfigurierbar"
+          }
+        }
+      }
+    },
+    "Frequency band": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frequenzband"
+          }
+        }
+      }
+    },
+    "From devices": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aus Geräten"
+          }
+        }
+      }
+    },
+    "Gateway vendor": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gateway-Hersteller"
+          }
+        }
+      }
+    },
+    "Good": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gut"
+          }
+        }
+      }
+    },
+    "Hidden by macOS (location permission)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Von macOS verborgen (Ortungsberechtigung)"
+          }
+        }
+      }
+    },
+    "Highlight speed drops": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geschwindigkeitseinbrüche hervorheben"
+          }
+        }
+      }
+    },
+    "Host name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hostname"
+          }
+        }
+      }
+    },
+    "ICMP echo": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ICMP-Echo"
+          }
+        }
+      }
+    },
+    "ICMP socket could not be opened (%@).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ICMP-Socket konnte nicht geöffnet werden (%@)."
+          }
+        }
+      }
+    },
+    "IEEE registry: %lld entries": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IEEE-Register: %lld Einträge"
+          }
+        }
+      }
+    },
+    "IP address": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IP-Adresse"
+          }
+        }
+      }
+    },
+    "IP address or host name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IP-Adresse oder Hostname"
+          }
+        }
+      }
+    },
+    "IP address or host name of the device": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IP-Adresse oder Hostname des Geräts"
+          }
+        }
+      }
+    },
+    "IP version": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IP-Version"
+          }
+        }
+      }
+    },
+    "IPv6 address": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPv6-Adresse"
+          }
+        }
+      }
+    },
+    "IPv6 gateway": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPv6-Gateway"
+          }
+        }
+      }
+    },
+    "Idle latency": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ruhe-Latenz"
+          }
+        }
+      }
+    },
+    "Idle latency before the test: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ruhe-Latenz vor dem Test: %@"
+          }
+        }
+      }
+    },
+    "Idle sleep prevented": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ruhezustand verhindert"
+          }
+        }
+      }
+    },
+    "If the macOS firewall is enabled, allow incoming connections for iperf3 when asked.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ist die macOS-Firewall aktiv, erlaube auf Nachfrage eingehende Verbindungen für iperf3."
+          }
+        }
+      }
+    },
+    "Import failed: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import fehlgeschlagen: %@"
+          }
+        }
+      }
+    },
+    "Import oui.csv …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "oui.csv importieren …"
+          }
+        }
+      }
+    },
+    "In use": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belegt"
+          }
+        }
+      }
+    },
+    "Incoming measurements": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eingehende Messungen"
+          }
+        }
+      }
+    },
+    "Incoming test from %@: %@, %@, %lld stream(s)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eingehender Test von %1$@: %2$@, %3$@, %4$lld Stream(s)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Incoming test from %1$@: %2$@, %3$@, %4$lld stream(s)"
+          }
+        }
+      }
+    },
+    "Increased latency": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erhöhte Latenz"
+          }
+        }
+      }
+    },
+    "Influenced by storage, file system, caching, CPU and the SMB protocol – not directly comparable with iPerf3 results.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beeinflusst durch Speicher, Dateisystem, Caching, CPU und das SMB-Protokoll – nicht direkt mit iPerf3-Ergebnissen vergleichbar."
+          }
+        }
+      }
+    },
+    "Install iperf3 (Debian/Ubuntu):": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iperf3 installieren (Debian/Ubuntu):"
+          }
+        }
+      }
+    },
+    "Install iperf3 on Raspberry Pi OS. When asked whether to start iperf3 as a daemon automatically, you may answer “Yes”:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installiere iperf3 unter Raspberry Pi OS. Auf die Frage, ob iperf3 automatisch als Daemon starten soll, kannst du mit „Ja“ antworten:"
+          }
+        }
+      }
+    },
+    "Install “Container Manager” from the Package Center (DSM 7.2 or newer).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installiere „Container Manager“ aus dem Paket-Zentrum (DSM 7.2 oder neuer)."
+          }
+        }
+      }
+    },
+    "Install “Container Station” from the App Center.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installiere „Container Station“ aus dem App Center."
+          }
+        }
+      }
+    },
+    "Instructions": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anleitung"
+          }
+        }
+      }
+    },
+    "Integrated iPerf3 server": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Integrierter iPerf3-Server"
+          }
+        }
+      }
+    },
+    "Interface": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schnittstelle"
+          }
+        }
+      }
+    },
+    "Interval": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intervall"
+          }
+        }
+      }
+    },
+    "Invalid port": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ungültiger Port"
+          }
+        }
+      }
+    },
+    "Jitter": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jitter"
+          }
+        }
+      }
+    },
+    "Jitter (UDP)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jitter (UDP)"
+          }
+        }
+      }
+    },
+    "Jitter (ping)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jitter (Ping)"
+          }
+        }
+      }
+    },
+    "Jitter: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jitter: %@"
+          }
+        }
+      }
+    },
+    "Known": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bekannt"
+          }
+        }
+      }
+    },
+    "Laptop": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laptop"
+          }
+        }
+      }
+    },
+    "Last %lld iPerf3 tests": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte %lld iPerf3-Tests"
+          }
+        }
+      }
+    },
+    "Last 24 hours": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte 24 Stunden"
+          }
+        }
+      }
+    },
+    "Last 30 days": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte 30 Tage"
+          }
+        }
+      }
+    },
+    "Last 7 days": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte 7 Tage"
+          }
+        }
+      }
+    },
+    "Last checked": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zuletzt geprüft"
+          }
+        }
+      }
+    },
+    "Last measurement": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte Messung"
+          }
+        }
+      }
+    },
+    "Last seen": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zuletzt gesehen"
+          }
+        }
+      }
+    },
+    "Last speed test": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzter Speedtest"
+          }
+        }
+      }
+    },
+    "Last year": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letztes Jahr"
+          }
+        }
+      }
+    },
+    "Latency": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latenz"
+          }
+        }
+      }
+    },
+    "Latency %@ above %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latenz %1$@ über %2$@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Latency %1$@ above %2$@"
+          }
+        }
+      }
+    },
+    "Latency %@ above threshold": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latenz %@ über dem Schwellenwert"
+          }
+        }
+      }
+    },
+    "Latency is measured in parallel to the throughput test.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Latenz wird parallel zum Durchsatztest gemessen."
+          }
+        }
+      }
+    },
+    "Latency measurement": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latenzmessung"
+          }
+        }
+      }
+    },
+    "Latency method": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latenzmethode"
+          }
+        }
+      }
+    },
+    "Latency over time": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latenzverlauf"
+          }
+        }
+      }
+    },
+    "Latency threshold": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latenz-Schwellenwert"
+          }
+        }
+      }
+    },
+    "Latency to target device": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latenz zum Zielgerät"
+          }
+        }
+      }
+    },
+    "Latency under load": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latenz unter Last"
+          }
+        }
+      }
+    },
+    "Latency · %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latenz · %@"
+          }
+        }
+      }
+    },
+    "Lets other devices measure against this Mac. The server only runs while you have started it here and stops when Netfang quits.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ermöglicht anderen Geräten, gegen diesen Mac zu messen. Der Server läuft nur, solange du ihn hier gestartet hast, und stoppt beim Beenden von Netfang."
+          }
+        }
+      }
+    },
+    "Limited subnet scan": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Begrenzter Subnetz-Scan"
+          }
+        }
+      }
+    },
+    "Link speed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link-Geschwindigkeit"
+          }
+        }
+      }
+    },
+    "Linux server": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linux-Server"
+          }
+        }
+      }
+    },
+    "Live": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live"
+          }
+        }
+      }
+    },
+    "Local IPv4 address": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokale IPv4-Adresse"
+          }
+        }
+      }
+    },
+    "Local volume": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokales Volume"
+          }
+        }
+      }
+    },
+    "Long series are shown as min/max range with mean per time slot; drops remain visible. All raw values are stored.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lange Reihen werden als Min/Max-Bereich mit Mittelwert pro Zeitabschnitt dargestellt; Einbrüche bleiben sichtbar. Alle Rohwerte werden gespeichert."
+          }
+        }
+      }
+    },
+    "Long-term Monitoring": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langzeitmessung"
+          }
+        }
+      }
+    },
+    "Long-term monitoring": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langzeitmessung"
+          }
+        }
+      }
+    },
+    "Long-term monitoring · %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langzeitmessung · %@"
+          }
+        }
+      }
+    },
+    "Loopback": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loopback"
+          }
+        }
+      }
+    },
+    "Loss": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verlust"
+          }
+        }
+      }
+    },
+    "Loss: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verlust: %@"
+          }
+        }
+      }
+    },
+    "Lost: %lld of %lld": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verloren: %1$lld von %2$lld"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Lost: %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "MAC address": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAC-Adresse"
+          }
+        }
+      }
+    },
+    "MB": {
+      "shouldTranslate": false
+    },
+    "Mac": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac"
+          }
+        }
+      }
+    },
+    "Manage": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwalten"
+          }
+        }
+      }
+    },
+    "Manual": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manuell"
+          }
+        }
+      }
+    },
+    "Max": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Max"
+          }
+        }
+      }
+    },
+    "Maximum": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximum"
+          }
+        }
+      }
+    },
+    "Maximum addresses": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximale Adressen"
+          }
+        }
+      }
+    },
+    "Mbit/s": {
+      "shouldTranslate": false
+    },
+    "Mbit/s (0 = unlimited)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mbit/s (0 = unbegrenzt)"
+          }
+        }
+      }
+    },
+    "Measure": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messen"
+          }
+        }
+      }
+    },
+    "Measure latency": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latenz messen"
+          }
+        }
+      }
+    },
+    "Measure latency during speed tests": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latenz während Speedtests messen"
+          }
+        }
+      }
+    },
+    "Measurement": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messung"
+          }
+        }
+      }
+    },
+    "Measurement as CSV …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messung als CSV …"
+          }
+        }
+      }
+    },
+    "Measurement as JSON …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messung als JSON …"
+          }
+        }
+      }
+    },
+    "Measurement cancelled": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messung abgebrochen"
+          }
+        }
+      }
+    },
+    "Measurement interval": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messintervall"
+          }
+        }
+      }
+    },
+    "Measurement limits": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grenzen der Messung"
+          }
+        }
+      }
+    },
+    "Measurement not possible": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messung nicht möglich"
+          }
+        }
+      }
+    },
+    "Measurement points": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messpunkte"
+          }
+        }
+      }
+    },
+    "Measurement points as CSV …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messpunkte als CSV …"
+          }
+        }
+      }
+    },
+    "Measurements": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messungen"
+          }
+        }
+      }
+    },
+    "Media device": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mediengerät"
+          }
+        }
+      }
+    },
+    "Method": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Methode"
+          }
+        }
+      }
+    },
+    "Metric": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messgröße"
+          }
+        }
+      }
+    },
+    "Min": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Min"
+          }
+        }
+      }
+    },
+    "Minimum": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimum"
+          }
+        }
+      }
+    },
+    "Model": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modell"
+          }
+        }
+      }
+    },
+    "Monitoring": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Überwachung"
+          }
+        }
+      }
+    },
+    "Monitoring %@, %lld problems": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Überwachung %1$@, %2$lld Probleme"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Monitoring %1$@, %2$lld problems"
+          }
+        }
+      }
+    },
+    "Monitoring could not be started": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Überwachung konnte nicht gestartet werden"
+          }
+        }
+      }
+    },
+    "Monitoring finished": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Überwachung beendet"
+          }
+        }
+      }
+    },
+    "Monitoring of %@ started (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Überwachung von %1$@ gestartet (%2$@)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Monitoring of %1$@ started (%2$@)"
+          }
+        }
+      }
+    },
+    "Monitoring stopped": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Überwachung gestoppt"
+          }
+        }
+      }
+    },
+    "More options": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weitere Optionen"
+          }
+        }
+      }
+    },
+    "Moving average": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gleitender Durchschnitt"
+          }
+        }
+      }
+    },
+    "Moving average window": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fenster des gleitenden Durchschnitts"
+          }
+        }
+      }
+    },
+    "NAS": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NAS"
+          }
+        }
+      }
+    },
+    "Name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name"
+          }
+        }
+      }
+    },
+    "Name, IP, MAC, vendor": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name, IP, MAC, Hersteller"
+          }
+        }
+      }
+    },
+    "Negotiated": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgehandelt"
+          }
+        }
+      }
+    },
+    "Negotiated speed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgehandelte Geschwindigkeit"
+          }
+        }
+      }
+    },
+    "Netfang": {
+      "shouldTranslate": false
+    },
+    "Netfang comparison – %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netfang-Vergleich – %@"
+          }
+        }
+      }
+    },
+    "Netfang long-term monitoring": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netfang-Langzeitmessung"
+          }
+        }
+      }
+    },
+    "Netfang uses its bundled iperf3 (BSD license) by default; if none is bundled, a system installation such as Homebrew. iperf3 3.17 or newer is required.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netfang verwendet standardmäßig das mitgelieferte iperf3 (BSD-Lizenz), sonst eine Systeminstallation wie Homebrew. Erforderlich ist iperf3 3.17 oder neuer."
+          }
+        }
+      }
+    },
+    "Network": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netzwerk"
+          }
+        }
+      }
+    },
+    "Network (SSID)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netzwerk (SSID)"
+          }
+        }
+      }
+    },
+    "Network Devices": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netzwerkgeräte"
+          }
+        }
+      }
+    },
+    "Network connection": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netzwerkverbindung"
+          }
+        }
+      }
+    },
+    "Network devices": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netzwerkgeräte"
+          }
+        }
+      }
+    },
+    "Network drive": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netzlaufwerk"
+          }
+        }
+      }
+    },
+    "Network interface": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netzwerkschnittstelle"
+          }
+        }
+      }
+    },
+    "Network interfaces": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netzwerkschnittstellen"
+          }
+        }
+      }
+    },
+    "Newer standard (%lld)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neuerer Standard (%lld)"
+          }
+        }
+      }
+    },
+    "Next in %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nächster in %@"
+          }
+        }
+      }
+    },
+    "No": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nein"
+          }
+        }
+      }
+    },
+    "No active network interface.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine aktive Netzwerkschnittstelle."
+          }
+        }
+      }
+    },
+    "No answer": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Antwort"
+          }
+        }
+      }
+    },
+    "No answer for %lld consecutive probes": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Antwort auf %lld aufeinanderfolgende Proben"
+          }
+        }
+      }
+    },
+    "No connection": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Verbindung"
+          }
+        }
+      }
+    },
+    "No connection to the iPerf3 server: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Verbindung zum iPerf3-Server: %@"
+          }
+        }
+      }
+    },
+    "No data yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Daten"
+          }
+        }
+      }
+    },
+    "No device selected": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Gerät ausgewählt"
+          }
+        }
+      }
+    },
+    "No devices yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Geräte"
+          }
+        }
+      }
+    },
+    "No events yet.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Ereignisse."
+          }
+        }
+      }
+    },
+    "No iPerf3 server": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein iPerf3-Server"
+          }
+        }
+      }
+    },
+    "No iPerf3 server found": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein iPerf3-Server gefunden"
+          }
+        }
+      }
+    },
+    "No iPerf3 server is running on %@:%@. Start iperf3 in server mode on the target device (iperf3 -s) – the setup assistant shows how.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auf %1$@:%2$@ läuft kein iPerf3-Server. Starte iperf3 im Servermodus auf dem Zielgerät (iperf3 -s) – der Einrichtungsassistent zeigt, wie."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "No iPerf3 server is running on %1$@:%2$@. Start iperf3 in server mode on the target device (iperf3 -s) – the setup assistant shows how."
+          }
+        }
+      }
+    },
+    "No measurement yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Messung"
+          }
+        }
+      }
+    },
+    "No measurements received yet.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Messungen empfangen."
+          }
+        }
+      }
+    },
+    "No network drive mounted": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Netzlaufwerk verbunden"
+          }
+        }
+      }
+    },
+    "No results yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Ergebnisse"
+          }
+        }
+      }
+    },
+    "No speed tests yet.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Speedtests."
+          }
+        }
+      }
+    },
+    "No target device": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Zielgerät"
+          }
+        }
+      }
+    },
+    "No tests yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Tests"
+          }
+        }
+      }
+    },
+    "No write access to %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Schreibzugriff auf %@."
+          }
+        }
+      }
+    },
+    "Noise": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rauschen"
+          }
+        }
+      }
+    },
+    "Not available": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht verfügbar"
+          }
+        }
+      }
+    },
+    "Not checked": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht geprüft"
+          }
+        }
+      }
+    },
+    "Not connected": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht verbunden"
+          }
+        }
+      }
+    },
+    "Not connected via Wi-Fi": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht per WLAN verbunden"
+          }
+        }
+      }
+    },
+    "Not enough free space on the volume (%@ required, %@ available).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht genug freier Speicher auf dem Volume (%1$@ benötigt, %2$@ verfügbar)."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Not enough free space on the volume (%1$@ required, %2$@ available)."
+          }
+        }
+      }
+    },
+    "Note: older Raspberry Pi models share USB and Ethernet bandwidth (Pi 3B+ ≈ 300 Mbit/s); the Pi 4/5 reach about 940 Mbit/s via Ethernet.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hinweis: Ältere Raspberry-Pi-Modelle teilen sich USB- und Ethernet-Bandbreite (Pi 3B+ ≈ 300 Mbit/s); Pi 4/5 erreichen per Ethernet etwa 940 Mbit/s."
+          }
+        }
+      }
+    },
+    "Notes": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notizen"
+          }
+        }
+      }
+    },
+    "Number of parallel connections (iperf3 -P)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anzahl paralleler Verbindungen (iperf3 -P)"
+          }
+        }
+      }
+    },
+    "Offline": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline"
+          }
+        }
+      }
+    },
+    "Omit start phase": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Startphase auslassen"
+          }
+        }
+      }
+    },
+    "Omitted (slow start)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ausgelassen (Slow Start)"
+          }
+        }
+      }
+    },
+    "Only small probe packets are sent here – the network is practically not loaded. Active bandwidth measurements (speed test, long-term monitoring with iPerf3) put additional load on the network.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hier werden nur kleine Prüfpakete gesendet – das Netzwerk wird praktisch nicht belastet. Aktive Bandbreitenmessungen (Speedtest, Langzeitmessung mit iPerf3) belasten das Netzwerk zusätzlich."
+          }
+        }
+      }
+    },
+    "Open": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffnen"
+          }
+        }
+      }
+    },
+    "Open setup assistant": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einrichtungsassistent öffnen"
+          }
+        }
+      }
+    },
+    "Open the port if a firewall is active (ufw / firewalld):": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Port öffnen, falls eine Firewall aktiv ist (ufw / firewalld):"
+          }
+        }
+      }
+    },
+    "Opening the test file": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffnen der Testdatei"
+          }
+        }
+      }
+    },
+    "Or as a single command:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oder als einzelner Befehl:"
+          }
+        }
+      }
+    },
+    "Or permanently as a systemd service:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oder dauerhaft als systemd-Dienst:"
+          }
+        }
+      }
+    },
+    "Other": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Andere"
+          }
+        }
+      }
+    },
+    "Other device": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anderes Gerät"
+          }
+        }
+      }
+    },
+    "Overview": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Übersicht"
+          }
+        }
+      }
+    },
+    "Packet loss": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paketverlust"
+          }
+        }
+      }
+    },
+    "Packet loss (UDP)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paketverlust (UDP)"
+          }
+        }
+      }
+    },
+    "Packet loss (ping)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paketverlust (Ping)"
+          }
+        }
+      }
+    },
+    "Parameters (JSON)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parameter (JSON)"
+          }
+        }
+      }
+    },
+    "Passive monitoring": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passive Überwachung"
+          }
+        }
+      }
+    },
+    "Passive monitoring only sends small probe packets. Active speed tests load the network for their duration (iPerf3 server required on the target). After a connection loss, monitoring continues automatically as soon as the target answers again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die passive Überwachung sendet nur kleine Prüfpakete. Aktive Speedtests belasten das Netzwerk für ihre Dauer (iPerf3-Server auf dem Ziel erforderlich). Nach einem Verbindungsverlust läuft die Überwachung automatisch weiter, sobald das Ziel wieder antwortet."
+          }
+        }
+      }
+    },
+    "Passive reachability monitoring": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passive Erreichbarkeitsüberwachung"
+          }
+        }
+      }
+    },
+    "Pause display": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anzeige pausieren"
+          }
+        }
+      }
+    },
+    "Pauses only the chart; the measurement continues.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pausiert nur das Diagramm; die Messung läuft weiter."
+          }
+        }
+      }
+    },
+    "Period": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeitraum"
+          }
+        }
+      }
+    },
+    "Phone": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telefon"
+          }
+        }
+      }
+    },
+    "Please choose a network drive or folder.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitte wähle ein Netzlaufwerk oder einen Ordner."
+          }
+        }
+      }
+    },
+    "Please choose a target device or enter an address.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitte wähle ein Zielgerät oder gib eine Adresse ein."
+          }
+        }
+      }
+    },
+    "Please choose a target device.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitte wähle ein Zielgerät."
+          }
+        }
+      }
+    },
+    "Poor": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schwach"
+          }
+        }
+      }
+    },
+    "Port": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Port"
+          }
+        }
+      }
+    },
+    "Port %@ on %@ is used by another service that does not speak the iPerf3 protocol.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Port %1$@ auf %2$@ wird von einem anderen Dienst verwendet, der das iPerf3-Protokoll nicht spricht."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Port %1$@ on %2$@ is used by another service that does not speak the iPerf3 protocol."
+          }
+        }
+      }
+    },
+    "Port used by another service": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Port von anderem Dienst belegt"
+          }
+        }
+      }
+    },
+    "Prefer bytes (MB/s) over bits (Mbit/s)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bytes (MB/s) statt Bits (Mbit/s) bevorzugen"
+          }
+        }
+      }
+    },
+    "Preparing test file": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testdatei wird vorbereitet"
+          }
+        }
+      }
+    },
+    "Prevent idle sleep during monitoring": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ruhezustand während der Überwachung verhindern"
+          }
+        }
+      }
+    },
+    "Primary": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Primär"
+          }
+        }
+      }
+    },
+    "Printer": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drucker"
+          }
+        }
+      }
+    },
+    "Private address (randomized)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Private Adresse (zufällig)"
+          }
+        }
+      }
+    },
+    "Problems": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probleme"
+          }
+        }
+      }
+    },
+    "Profile": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profil"
+          }
+        }
+      }
+    },
+    "Progress": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fortschritt"
+          }
+        }
+      }
+    },
+    "Protocol": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Protokoll"
+          }
+        }
+      }
+    },
+    "Quick test": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schnelltest"
+          }
+        }
+      }
+    },
+    "Raspberry Pi": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raspberry Pi"
+          }
+        }
+      }
+    },
+    "Reachability": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erreichbarkeit"
+          }
+        }
+      }
+    },
+    "Reachability and iPerf3 server are checked after saving.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erreichbarkeit und iPerf3-Server werden nach dem Speichern geprüft."
+          }
+        }
+      }
+    },
+    "Reachable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erreichbar"
+          }
+        }
+      }
+    },
+    "Read": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lesen"
+          }
+        }
+      }
+    },
+    "Reading": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lesen"
+          }
+        }
+      }
+    },
+    "Reading ARP table …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lese ARP-Tabelle …"
+          }
+        }
+      }
+    },
+    "Reads and writes bypass the macOS file cache so the data really travels over the network.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lese- und Schreibvorgänge umgehen den macOS-Dateicache, damit die Daten tatsächlich über das Netzwerk laufen."
+          }
+        }
+      }
+    },
+    "Ready": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereit"
+          }
+        }
+      }
+    },
+    "Real file transfer – not comparable with iPerf3": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Echte Dateiübertragung – nicht mit iPerf3 vergleichbar"
+          }
+        }
+      }
+    },
+    "Recent speed tests": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzte Speedtests"
+          }
+        }
+      }
+    },
+    "Refresh": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualisieren"
+          }
+        }
+      }
+    },
+    "Refresh volumes": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volumes aktualisieren"
+          }
+        }
+      }
+    },
+    "Remove": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entfernen"
+          }
+        }
+      }
+    },
+    "Remove from favorites": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aus Favoriten entfernen"
+          }
+        }
+      }
+    },
+    "Removing test files": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testdateien werden entfernt"
+          }
+        }
+      }
+    },
+    "Repetitions: %lld": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wiederholungen: %lld"
+          }
+        }
+      }
+    },
+    "Reset filters": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filter zurücksetzen"
+          }
+        }
+      }
+    },
+    "Result": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ergebnis"
+          }
+        }
+      }
+    },
+    "Results": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messergebnisse"
+          }
+        }
+      }
+    },
+    "Results include storage, file system, caching, CPU and SMB protocol effects and are not directly comparable with iPerf3 measurements.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Ergebnisse enthalten Einflüsse von Speicher, Dateisystem, Caching, CPU und SMB-Protokoll und sind nicht direkt mit iPerf3-Messungen vergleichbar."
+          }
+        }
+      }
+    },
+    "Resume display": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anzeige fortsetzen"
+          }
+        }
+      }
+    },
+    "Retransmits: %lld": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retransmits: %lld"
+          }
+        }
+      }
+    },
+    "Router": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Router"
+          }
+        }
+      }
+    },
+    "Run %lld of %lld": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durchlauf %1$lld von %2$lld"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Run %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "Running": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Läuft"
+          }
+        }
+      }
+    },
+    "Running for": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Läuft seit"
+          }
+        }
+      }
+    },
+    "Running on port %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Läuft auf Port %@"
+          }
+        }
+      }
+    },
+    "Running …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Läuft …"
+          }
+        }
+      }
+    },
+    "SMB file transfer": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SMB-Dateiübertragung"
+          }
+        }
+      }
+    },
+    "SMB file transfers include storage and protocol effects; iPerf3 measures the pure network throughput.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SMB-Dateiübertragungen enthalten Speicher- und Protokolleffekte; iPerf3 misst den reinen Netzwerkdurchsatz."
+          }
+        }
+      }
+    },
+    "SMB signing/encryption, the disks of the NAS and the CPU of both sides influence the result.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SMB-Signierung/-Verschlüsselung, die Laufwerke des NAS und die CPU beider Seiten beeinflussen das Ergebnis."
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sichern"
+          }
+        }
+      }
+    },
+    "Save partial result": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teilergebnis sichern"
+          }
+        }
+      }
+    },
+    "Save result": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ergebnis sichern"
+          }
+        }
+      }
+    },
+    "Save results automatically": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ergebnisse automatisch sichern"
+          }
+        }
+      }
+    },
+    "Save the following docker-compose.yml on the target system:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speichere die folgende docker-compose.yml auf dem Zielsystem:"
+          }
+        }
+      }
+    },
+    "Saved": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesichert"
+          }
+        }
+      }
+    },
+    "Saved measurements are kept.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesicherte Messungen bleiben erhalten."
+          }
+        }
+      }
+    },
+    "Scanning %lld addresses in the local subnet …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scanne %lld Adressen im lokalen Subnetz …"
+          }
+        }
+      }
+    },
+    "Search for devices": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nach Geräten suchen"
+          }
+        }
+      }
+    },
+    "Search network": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netzwerk durchsuchen"
+          }
+        }
+      }
+    },
+    "Search target, method, interface …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ziel, Methode, Schnittstelle suchen …"
+          }
+        }
+      }
+    },
+    "Search the local network automatically or add a device by IP address or host name.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durchsuche das lokale Netzwerk automatisch oder füge ein Gerät per IP-Adresse oder Hostname hinzu."
+          }
+        }
+      }
+    },
+    "Searching Bonjour services …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suche Bonjour-Dienste …"
+          }
+        }
+      }
+    },
+    "Searching …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suche …"
+          }
+        }
+      }
+    },
+    "Security": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sicherheit"
+          }
+        }
+      }
+    },
+    "Select a device to see details.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle ein Gerät aus, um Details zu sehen."
+          }
+        }
+      }
+    },
+    "Select at least two measurements (⌘-click) to compare them": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle mindestens zwei Messungen aus (⌘-Klick), um sie zu vergleichen"
+          }
+        }
+      }
+    },
+    "Sending failed (%@).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Senden fehlgeschlagen (%@)."
+          }
+        }
+      }
+    },
+    "Sequential read": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sequenzielles Lesen"
+          }
+        }
+      }
+    },
+    "Sequential write": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sequenzielles Schreiben"
+          }
+        }
+      }
+    },
+    "Series": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reihe"
+          }
+        }
+      }
+    },
+    "Server error": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serverfehler"
+          }
+        }
+      }
+    },
+    "Server listening on port %@ (iperf3 %@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server lauscht auf Port %1$@ (iperf3 %2$@)"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Server listening on port %1$@ (iperf3 %2$@)"
+          }
+        }
+      }
+    },
+    "Server log": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serverprotokoll"
+          }
+        }
+      }
+    },
+    "Server stopped": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server gestoppt"
+          }
+        }
+      }
+    },
+    "Server version": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serverversion"
+          }
+        }
+      }
+    },
+    "Services": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dienste"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen"
+          }
+        }
+      }
+    },
+    "Setup Assistant": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einrichtungsassistent"
+          }
+        }
+      }
+    },
+    "Show details": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Details anzeigen"
+          }
+        }
+      }
+    },
+    "Show in Finder": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Im Finder zeigen"
+          }
+        }
+      }
+    },
+    "Show in results": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Messergebnissen zeigen"
+          }
+        }
+      }
+    },
+    "Show measurement points": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messpunkte anzeigen"
+          }
+        }
+      }
+    },
+    "Signal quality": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signalqualität"
+          }
+        }
+      }
+    },
+    "Signal strength": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signalstärke"
+          }
+        }
+      }
+    },
+    "Signal-to-noise ratio": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signal-Rausch-Abstand"
+          }
+        }
+      }
+    },
+    "Smart home": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smart Home"
+          }
+        }
+      }
+    },
+    "Source device": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quellgerät"
+          }
+        }
+      }
+    },
+    "Sources": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quellen"
+          }
+        }
+      }
+    },
+    "Speed Test": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geschwindigkeitstest"
+          }
+        }
+      }
+    },
+    "Speed drop": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geschwindigkeitseinbruch"
+          }
+        }
+      }
+    },
+    "Speed drop threshold: %lld %%": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schwelle für Einbrüche: %lld %%"
+          }
+        }
+      }
+    },
+    "Speed test": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speedtest"
+          }
+        }
+      }
+    },
+    "Speed test failed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speedtest fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "Speed test postponed – target not reachable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speedtest verschoben – Ziel nicht erreichbar"
+          }
+        }
+      }
+    },
+    "Speed test running …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speedtest läuft …"
+          }
+        }
+      }
+    },
+    "Speed tests": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speedtests"
+          }
+        }
+      }
+    },
+    "Stability test": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stabilitätstest"
+          }
+        }
+      }
+    },
+    "Standard": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standard"
+          }
+        }
+      }
+    },
+    "Standard test": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standardtest"
+          }
+        }
+      }
+    },
+    "Start": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start"
+          }
+        }
+      }
+    },
+    "Start Speed Test": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speedtest starten"
+          }
+        }
+      }
+    },
+    "Start monitoring": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Überwachung starten"
+          }
+        }
+      }
+    },
+    "Start server": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server starten"
+          }
+        }
+      }
+    },
+    "Start speed test": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speedtest starten"
+          }
+        }
+      }
+    },
+    "Start test": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test starten"
+          }
+        }
+      }
+    },
+    "Start the container:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Container starten:"
+          }
+        }
+      }
+    },
+    "Start the measurement (⌘R)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messung starten (⌘R)"
+          }
+        }
+      }
+    },
+    "Start the monitoring to see the latency in real time.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Starte die Überwachung, um die Latenz in Echtzeit zu sehen."
+          }
+        }
+      }
+    },
+    "Start the project. If the DSM firewall is enabled, allow TCP and UDP port %lld.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Starte das Projekt. Ist die DSM-Firewall aktiv, erlaube TCP- und UDP-Port %lld."
+          }
+        }
+      }
+    },
+    "Start the server (stop with Ctrl-C):": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server starten (Beenden mit Ctrl-C):"
+          }
+        }
+      }
+    },
+    "Start the server in the folder containing iperf3.exe:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server im Ordner mit iperf3.exe starten:"
+          }
+        }
+      }
+    },
+    "Start the server in the foreground:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server im Vordergrund starten:"
+          }
+        }
+      }
+    },
+    "Start the server manually:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server manuell starten:"
+          }
+        }
+      }
+    },
+    "Started": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestartet"
+          }
+        }
+      }
+    },
+    "Status": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        }
+      }
+    },
+    "Stop": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stopp"
+          }
+        }
+      }
+    },
+    "Stop monitoring": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Überwachung stoppen"
+          }
+        }
+      }
+    },
+    "Stop search": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suche stoppen"
+          }
+        }
+      }
+    },
+    "Stop server": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server stoppen"
+          }
+        }
+      }
+    },
+    "Stopped": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestoppt"
+          }
+        }
+      }
+    },
+    "Storage location": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speicherort"
+          }
+        }
+      }
+    },
+    "Streams: %lld": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Streams: %lld"
+          }
+        }
+      }
+    },
+    "Subnet scan": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subnetz-Scan"
+          }
+        }
+      }
+    },
+    "Summary as CSV …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zusammenfassung als CSV …"
+          }
+        }
+      }
+    },
+    "Supported methods": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unterstützte Methoden"
+          }
+        }
+      }
+    },
+    "Switch": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switch"
+          }
+        }
+      }
+    },
+    "Symbol": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symbol"
+          }
+        }
+      }
+    },
+    "System installation": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Systeminstallation"
+          }
+        }
+      }
+    },
+    "TCP bandwidth limit": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TCP-Bandbreitenlimit"
+          }
+        }
+      }
+    },
+    "TCP handshake": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TCP-Handshake"
+          }
+        }
+      }
+    },
+    "TCP mode measures the duration of the TCP handshake. A refused connection also counts as an answer. Useful if the target blocks ICMP.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der TCP-Modus misst die Dauer des TCP-Handshakes. Eine abgewiesene Verbindung zählt ebenfalls als Antwort. Nützlich, wenn das Ziel ICMP blockiert."
+          }
+        }
+      }
+    },
+    "TCP retransmits": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TCP-Retransmits"
+          }
+        }
+      }
+    },
+    "Tablet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tablet"
+          }
+        }
+      }
+    },
+    "Target": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ziel"
+          }
+        }
+      }
+    },
+    "Target address": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zieladresse"
+          }
+        }
+      }
+    },
+    "Target and method": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ziel und Methode"
+          }
+        }
+      }
+    },
+    "Target device": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zielgerät"
+          }
+        }
+      }
+    },
+    "Test": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test"
+          }
+        }
+      }
+    },
+    "Test data is random and therefore practically incompressible; every block is unique (no deduplication).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Testdaten sind zufällig und damit praktisch nicht komprimierbar; jeder Block ist einzigartig (keine Deduplizierung)."
+          }
+        }
+      }
+    },
+    "Test failed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test fehlgeschlagen"
+          }
+        }
+      }
+    },
+    "Test from %@ finished: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test von %1$@ beendet: %2$@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Test from %1$@ finished: %2$@"
+          }
+        }
+      }
+    },
+    "Test now": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jetzt testen"
+          }
+        }
+      }
+    },
+    "The address %@ could not be resolved.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Adresse %@ konnte nicht aufgelöst werden."
+          }
+        }
+      }
+    },
+    "The duration must be between 1 second and 24 hours.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Dauer muss zwischen 1 Sekunde und 24 Stunden liegen."
+          }
+        }
+      }
+    },
+    "The first speed test starts a few seconds after the start.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der erste Speedtest beginnt wenige Sekunden nach dem Start."
+          }
+        }
+      }
+    },
+    "The iPerf3 server could not be checked.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der iPerf3-Server konnte nicht geprüft werden."
+          }
+        }
+      }
+    },
+    "The iPerf3 server is currently busy with another test. Please try again in a moment.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der iPerf3-Server ist gerade mit einem anderen Test beschäftigt. Bitte versuche es gleich noch einmal."
+          }
+        }
+      }
+    },
+    "The iPerf3 server on %@ is currently running another test. Please wait a moment and try again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der iPerf3-Server auf %@ führt gerade einen anderen Test aus. Bitte warte einen Moment und versuche es erneut."
+          }
+        }
+      }
+    },
+    "The iperf3 version %@ is too old. Netfang requires iperf3 3.17 or newer for live measurement data.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die iperf3-Version %@ ist zu alt. Netfang benötigt iperf3 3.17 oder neuer für Live-Messdaten."
+          }
+        }
+      }
+    },
+    "The local macOS cache is bypassed with F_NOCACHE; writes are completed with fsync.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der lokale macOS-Cache wird mit F_NOCACHE umgangen; Schreibvorgänge werden mit fsync abgeschlossen."
+          }
+        }
+      }
+    },
+    "The measurement interval must be between 0.1 and 60 seconds.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Messintervall muss zwischen 0,1 und 60 Sekunden liegen."
+          }
+        }
+      }
+    },
+    "The number of parallel streams must be between 1 and 128.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Anzahl paralleler Streams muss zwischen 1 und 128 liegen."
+          }
+        }
+      }
+    },
+    "The omitted start phase must be shorter than the test.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die ausgelassene Startphase muss kürzer als der Test sein."
+          }
+        }
+      }
+    },
+    "The port must be between 1 and 65535.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Port muss zwischen 1 und 65535 liegen."
+          }
+        }
+      }
+    },
+    "The server could not be started (status %d). Is the port already in use?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Server konnte nicht gestartet werden (Status %d). Ist der Port bereits belegt?"
+          }
+        }
+      }
+    },
+    "The server runs as long as the shell session is open. To keep it running in the background:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Server läuft, solange die Shell-Sitzung offen ist. Damit er im Hintergrund weiterläuft:"
+          }
+        }
+      }
+    },
+    "The server's RAM cache cannot be controlled from the Mac. Reading right after writing may be served from it – choose a file size larger than the RAM of the NAS for realistic read values.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der RAM-Cache des Servers lässt sich vom Mac aus nicht steuern. Direkt nach dem Schreiben kann das Lesen daraus bedient werden – wähle für realistische Lesewerte eine Dateigröße über dem RAM des NAS."
+          }
+        }
+      }
+    },
+    "The target answers again": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Ziel antwortet wieder"
+          }
+        }
+      }
+    },
+    "The test ended without measurement results.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Test endete ohne Messergebnisse."
+          }
+        }
+      }
+    },
+    "The values measured so far are shown. You can save them as a partial result.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die bisher gemessenen Werte werden angezeigt. Du kannst sie als Teilergebnis sichern."
+          }
+        }
+      }
+    },
+    "This cannot be undone.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dies kann nicht rückgängig gemacht werden."
+          }
+        }
+      }
+    },
+    "This test copies real files to a mounted network drive. Besides the network, the result depends on the disks of the server, the file system, caches, CPU performance and the SMB protocol. iPerf3 measures the pure network throughput instead.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieser Test kopiert echte Dateien auf ein verbundenes Netzlaufwerk. Neben dem Netzwerk hängt das Ergebnis von den Laufwerken des Servers, dem Dateisystem, Caches, der CPU-Leistung und dem SMB-Protokoll ab. iPerf3 misst dagegen den reinen Netzwerkdurchsatz."
+          }
+        }
+      }
+    },
+    "Threshold": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schwellenwert"
+          }
+        }
+      }
+    },
+    "Threshold %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schwellenwert %@"
+          }
+        }
+      }
+    },
+    "Throughput": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durchsatz"
+          }
+        }
+      }
+    },
+    "Thunderbolt Bridge": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thunderbolt-Bridge"
+          }
+        }
+      }
+    },
+    "Time": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeit"
+          }
+        }
+      }
+    },
+    "Timeout": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeitüberschreitung"
+          }
+        }
+      }
+    },
+    "To measure the speed to this device, iperf3 must run there in server mode.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um die Geschwindigkeit zu diesem Gerät zu messen, muss dort iperf3 im Servermodus laufen."
+          }
+        }
+      }
+    },
+    "Tools": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werkzeuge"
+          }
+        }
+      }
+    },
+    "Transfer rate": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Übertragungsrate"
+          }
+        }
+      }
+    },
+    "Transmit rate": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Senderate"
+          }
+        }
+      }
+    },
+    "TrueNAS SCALE: alternatively install a custom app with the image “networkstatic/iperf3”, argument “-s” and host networking.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TrueNAS SCALE: Alternativ eine Custom App mit dem Image „networkstatic/iperf3“, Argument „-s“ und Host-Netzwerk installieren."
+          }
+        }
+      }
+    },
+    "TrueNAS ships with iperf3. Open the shell (System ▸ Shell) or connect via SSH and start the server:": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TrueNAS bringt iperf3 mit. Öffne die Shell (System ▸ Shell) oder verbinde dich per SSH und starte den Server:"
+          }
+        }
+      }
+    },
+    "Type": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Typ"
+          }
+        }
+      }
+    },
+    "UDP 500 Mbit/s": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "UDP 500 Mbit/s"
+          }
+        }
+      }
+    },
+    "UDP requires a target bandwidth greater than 0.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "UDP erfordert eine Zielbandbreite größer als 0."
+          }
+        }
+      }
+    },
+    "UDP sends at exactly this rate; jitter and packet loss are measured by the receiver.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "UDP sendet genau mit dieser Rate; Jitter und Paketverlust misst der Empfänger."
+          }
+        }
+      }
+    },
+    "UDP target bandwidth": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "UDP-Zielbandbreite"
+          }
+        }
+      }
+    },
+    "Unit": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einheit"
+          }
+        }
+      }
+    },
+    "Unit of the y axis": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einheit der Y-Achse"
+          }
+        }
+      }
+    },
+    "Unknown": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unbekannt"
+          }
+        }
+      }
+    },
+    "Unlimited": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unbegrenzt"
+          }
+        }
+      }
+    },
+    "Unreachable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht erreichbar"
+          }
+        }
+      }
+    },
+    "Upload": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upload"
+          }
+        }
+      }
+    },
+    "Upload / Write": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upload / Schreiben"
+          }
+        }
+      }
+    },
+    "Upload to this Mac": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upload zu diesem Mac"
+          }
+        }
+      }
+    },
+    "Vendor": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hersteller"
+          }
+        }
+      }
+    },
+    "Vendor database": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herstellerdatenbank"
+          }
+        }
+      }
+    },
+    "Visible time range": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sichtbarer Zeitraum"
+          }
+        }
+      }
+    },
+    "Waiting for connection": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warte auf Verbindung"
+          }
+        }
+      }
+    },
+    "Waiting for the first measurement …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warte auf den ersten Messwert …"
+          }
+        }
+      }
+    },
+    "Wi-Fi": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WLAN"
+          }
+        }
+      }
+    },
+    "Wi-Fi information is not available.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WLAN-Informationen sind nicht verfügbar."
+          }
+        }
+      }
+    },
+    "Windows (PowerShell)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Windows (PowerShell)"
+          }
+        }
+      }
+    },
+    "Windows PC": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Windows-PC"
+          }
+        }
+      }
+    },
+    "With “network_mode: host” Docker's NAT layer is avoided, which gives more accurate results at 10 Gbit/s.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit „network_mode: host“ wird die NAT-Schicht von Docker umgangen, was bei 10 Gbit/s genauere Ergebnisse liefert."
+          }
+        }
+      }
+    },
+    "Write": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schreiben"
+          }
+        }
+      }
+    },
+    "Write and read": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schreiben und Lesen"
+          }
+        }
+      }
+    },
+    "Writing": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schreiben"
+          }
+        }
+      }
+    },
+    "Y-axis maximum": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximum der Y-Achse"
+          }
+        }
+      }
+    },
+    "Yes": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ja"
+          }
+        }
+      }
+    },
+    "Zoom": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoom"
+          }
+        }
+      }
+    },
+    "client download %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Client-Download %@"
+          }
+        }
+      }
+    },
+    "client upload %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Client-Upload %@"
+          }
+        }
+      }
+    },
+    "e.g. NAS in the basement": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "z. B. NAS im Keller"
+          }
+        }
+      }
+    },
+    "every": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "alle"
+          }
+        }
+      }
+    },
+    "iPerf3": {
+      "shouldTranslate": false
+    },
+    "iPerf3 Server": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPerf3-Server"
+          }
+        }
+      }
+    },
+    "iPerf3 TCP/UDP": {
+      "shouldTranslate": false
+    },
+    "iPerf3 every %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPerf3 alle %@"
+          }
+        }
+      }
+    },
+    "iPerf3 port": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPerf3-Port"
+          }
+        }
+      }
+    },
+    "iPerf3 reported an error: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPerf3 meldete einen Fehler: %@"
+          }
+        }
+      }
+    },
+    "iPerf3 server": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPerf3-Server"
+          }
+        }
+      }
+    },
+    "iPerf3 server busy": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPerf3-Server belegt"
+          }
+        }
+      }
+    },
+    "iPerf3 server on the target device": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPerf3-Server auf dem Zielgerät"
+          }
+        }
+      }
+    },
+    "iPerf3 server reachable": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPerf3-Server erreichbar"
+          }
+        }
+      }
+    },
+    "iPerf3 server ready": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPerf3-Server bereit"
+          }
+        }
+      }
+    },
+    "iPerf3 speed test": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPerf3-Speedtest"
+          }
+        }
+      }
+    },
+    "iperf %@ – %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "iperf %1$@ – %2$@"
+          }
+        }
+      },
+      "shouldTranslate": false
+    },
+    "iperf3": {
+      "shouldTranslate": false
+    },
+    "iperf3 %@ · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "iperf3 %1$@ · %2$@"
+          }
+        }
+      },
+      "shouldTranslate": false
+    },
+    "iperf3 could not be found. Netfang normally ships its own copy; alternatively install iperf3 (e.g. with Homebrew) or set a path in the settings.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iperf3 wurde nicht gefunden. Netfang bringt normalerweise eine eigene Kopie mit; alternativ iperf3 installieren (z. B. mit Homebrew) oder in den Einstellungen einen Pfad festlegen."
+          }
+        }
+      }
+    },
+    "iperf3 exited unexpectedly (status %d).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iperf3 wurde unerwartet beendet (Status %d)."
+          }
+        }
+      }
+    },
+    "iperf3 exited unexpectedly (status %d): %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iperf3 wurde unerwartet beendet (Status %1$d): %2$@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "iperf3 exited unexpectedly (status %1$d): %2$@"
+          }
+        }
+      }
+    },
+    "iperf3 exited with status %d": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iperf3 wurde mit Status %d beendet"
+          }
+        }
+      }
+    },
+    "iperf3 used": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwendetes iperf3"
+          }
+        }
+      }
+    },
+    "macOS may ask once whether Netfang may accept incoming connections (firewall).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS fragt eventuell einmalig, ob Netfang eingehende Verbindungen annehmen darf (Firewall)."
+          }
+        }
+      }
+    },
+    "ms": {
+      "shouldTranslate": false
+    },
+    "of %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "von %@"
+          }
+        }
+      }
+    },
+    "passive only": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nur passiv"
+          }
+        }
+      }
+    },
+    "to %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "zu %@"
+          }
+        }
+      }
+    },
+    "Ø %@": {
+      "shouldTranslate": false
+    },
+    "Ø %@ %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Ø %1$@ %2$@"
+          }
+        }
+      },
+      "shouldTranslate": false
+    },
+    "Ø %@ latency": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ø %@ Latenz"
+          }
+        }
+      }
+    },
+    "Ø %@ under load": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ø %@ unter Last"
+          }
+        }
+      }
+    },
+    "Ø Download": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ø Download"
+          }
+        }
+      }
+    },
+    "Ø Latency": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ø Latenz"
+          }
+        }
+      }
+    },
+    "Ø Read": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ø Lesen"
+          }
+        }
+      }
+    },
+    "Ø Speed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ø Geschwindigkeit"
+          }
+        }
+      }
+    },
+    "Ø Upload": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ø Upload"
+          }
+        }
+      }
+    },
+    "Ø Write": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ø Schreiben"
+          }
+        }
+      }
+    },
+    "–": {
+      "shouldTranslate": false
+    },
+    "•": {
+      "shouldTranslate": false
+    },
+    "… and %lld more": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "… und %lld weitere"
+          }
+        }
+      }
+    },
+    "↑ %@": {
+      "shouldTranslate": false
+    },
+    "↓ %@": {
+      "shouldTranslate": false
+    }
+  },
+  "version": "1.0"
+}
