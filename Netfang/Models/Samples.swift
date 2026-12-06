@@ -64,6 +64,7 @@ struct MonitoringEvent: Codable, Hashable, Sendable, Identifiable {
         case connectionRestored
         case activeTestCompleted
         case activeTestFailed
+        case settingsChanged
         case finished
 
         var title: String {
@@ -76,6 +77,7 @@ struct MonitoringEvent: Codable, Hashable, Sendable, Identifiable {
             case .connectionRestored: String(localized: "Connection restored")
             case .activeTestCompleted: String(localized: "Speed test")
             case .activeTestFailed: String(localized: "Speed test failed")
+            case .settingsChanged: String(localized: "Settings changed")
             case .finished: String(localized: "Finished")
             }
         }
@@ -90,6 +92,7 @@ struct MonitoringEvent: Codable, Hashable, Sendable, Identifiable {
             case .connectionRestored: "checkmark.circle"
             case .activeTestCompleted: "speedometer"
             case .activeTestFailed: "exclamationmark.triangle"
+            case .settingsChanged: "slider.horizontal.3"
             case .finished: "stop.circle"
             }
         }

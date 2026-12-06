@@ -21,7 +21,9 @@ struct SpeedTestView: View {
             }
         }
         .navigationTitle(String(localized: "Speed Test"))
-        .navigationSubtitle(model.activeTarget.map { "\($0.name) · \($0.host):\($0.port)" } ?? "")
+        .navigationSubtitle(model.activeTarget.map { target in
+            [target.name, target.host, model.activeMethod?.title].compactMap { $0 }.joined(separator: " · ")
+        } ?? "")
         .toolbar {
             ToolbarItem(placement: .primaryAction) {
                 if model.isBusy {
@@ -37,7 +39,10 @@ struct SpeedTestView: View {
                 }
             }
         }
-        .onAppear { model.applyPendingSelection() }
+        .onAppear {
+            model.applyPendingSelection()
+            if model.availability == nil && !model.isBusy { model.scheduleDetection() }
+        }
     }
 
     @ViewBuilder
@@ -46,7 +51,7 @@ struct SpeedTestView: View {
         case .checking:
             HStack(spacing: 10) {
                 ProgressView().controlSize(.small)
-                Text(String(localized: "Checking iPerf3 server and measuring idle latency …"))
+                Text(model.checkingMessage)
                     .foregroundStyle(.secondary)
             }
             .card()
@@ -85,7 +90,7 @@ struct SpeedTestView: View {
                     Label(model.isBusy ? String(localized: "Waiting for the first measurement …") : String(localized: "No measurement yet"),
                           systemImage: "chart.xyaxis.line")
                 } description: {
-                    Text(String(localized: "Choose a target device with a running iPerf3 server and start the test. Values appear in real time."))
+                    Text(String(localized: "Choose a target device and start the test. Netfang picks a suitable method automatically; values appear in real time."))
                 }
                 .frame(height: 300)
             } else {
@@ -132,8 +137,14 @@ struct SpeedTestView: View {
             }
         } content: {
             VStack(alignment: .leading, spacing: 8) {
-                if let config = model.activeConfiguration {
-                    InfoRow(label: String(localized: "Method"), value: config.summary)
+                if model.activeConfiguration != nil {
+                    InfoRow(label: String(localized: "Method"), value: model.methodDescription)
+                }
+                if let system = model.remoteSystem {
+                    InfoRow(label: String(localized: "Remote system"), value: system)
+                }
+                ForEach(model.connectionNotes, id: \.self) { note in
+                    Text(note).font(.caption).foregroundStyle(.secondary)
                 }
                 if model.activeConfiguration?.direction.includesUpload == true {
                     InfoRow(label: String(localized: "Average upload (receiver)"), value: Formatters.throughput(model.finalUploadBps, unit: settings.throughputUnit, preferBytes: settings.preferBytes))
@@ -157,15 +168,20 @@ struct SpeedTestView: View {
                         InfoRow(label: String(localized: "Server version"), value: version)
                     }
                 }
-                if let executable = model.executable {
+                if model.activeMethod == .iperf3, let executable = model.executable {
                     InfoRow(label: String(localized: "iperf3 used"), value: "\(executable.version?.description ?? "?") – \(executable.source.title)")
                 }
-                Divider()
-                Text(String(localized: "Equivalent terminal command"))
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-                if let config = model.activeConfiguration {
-                    CopyableCommand(command: IPerfArguments.commandLine(config))
+                if model.activeMethod == .ssh {
+                    Text(String(localized: "SSH encrypts the data. On slow devices the encryption can limit the result below the network speed – iPerf3 measures without this overhead."))
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                }
+                if let command = model.equivalentCommand {
+                    Divider()
+                    Text(String(localized: "Equivalent terminal command"))
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                    CopyableCommand(command: command)
                 }
             }
         }
@@ -182,6 +198,7 @@ struct SpeedTestConfigurationCard: View {
 
     var body: some View {
         Card(String(localized: "Configuration"), symbol: "slider.horizontal.3") {
+            if model.showsIPerfOptions {
             Button {
                 withAnimation(.snappy) { showAdvanced.toggle() }
             } label: {
@@ -189,18 +206,41 @@ struct SpeedTestConfigurationCard: View {
                       systemImage: showAdvanced ? "chevron.up" : "chevron.down")
             }
             .buttonStyle(.borderless)
+            }
         } content: {
             VStack(alignment: .leading, spacing: 14) {
                 HStack(alignment: .firstTextBaseline, spacing: 16) {
                     TargetPicker(selectedDeviceID: $model.selectedDeviceID, adHocHost: $model.adHocHost, devices: devices)
-                    Picker(String(localized: "Direction"), selection: $model.configuration.direction) {
-                        ForEach(TransferDirection.allCases) { direction in
-                            Label(direction.title, systemImage: direction.symbolName).tag(direction)
+                    Picker(String(localized: "Method"), selection: $model.method) {
+                        ForEach(ThroughputMethod.allCases) { method in
+                            Text(method.title).tag(method)
                         }
                     }
                     .pickerStyle(.segmented)
-                    .frame(maxWidth: 360)
+                    .fixedSize()
                 }
+                .disabled(model.isBusy)
+
+                MethodAvailabilityRow(model: model)
+
+                if model.showsSSHLogin {
+                    SSHLoginRow(model: model)
+                        .disabled(model.isBusy)
+                }
+                if model.showsHTTPLink {
+                    HTTPLinkRow(model: model)
+                        .disabled(model.isBusy)
+                }
+
+                Picker(String(localized: "Direction"), selection: $model.configuration.direction) {
+                    ForEach(TransferDirection.allCases) { direction in
+                        Label(direction.title, systemImage: direction.symbolName).tag(direction)
+                    }
+                }
+                .pickerStyle(.segmented)
+                .frame(maxWidth: 420)
+                .disabled(model.isBusy || model.plannedMethod == .http)
+                .help(model.plannedMethod == .http ? String(localized: "HTTP can only measure the download direction.") : "")
 
                 HStack(spacing: 16) {
                     Picker(String(localized: "Profile"), selection: $model.profile) {
@@ -216,21 +256,23 @@ struct SpeedTestConfigurationCard: View {
                         }
                         .fixedSize()
                     }
-                    Picker(String(localized: "Protocol"), selection: $model.configuration.transport) {
-                        ForEach(TransportProtocol.allCases) { Text($0.title).tag($0) }
+                    if model.showsIPerfOptions {
+                        Picker(String(localized: "Protocol"), selection: $model.configuration.transport) {
+                            ForEach(TransportProtocol.allCases) { Text($0.title).tag($0) }
+                        }
+                        .pickerStyle(.segmented)
+                        .fixedSize()
+                        Stepper(value: $model.configuration.parallelStreams, in: 1...128) {
+                            Text(String(localized: "Streams: \(model.configuration.parallelStreams)")).monospacedDigit()
+                        }
+                        .fixedSize()
+                        .help(String(localized: "Number of parallel connections (iperf3 -P)"))
                     }
-                    .pickerStyle(.segmented)
-                    .fixedSize()
-                    Stepper(value: $model.configuration.parallelStreams, in: 1...128) {
-                        Text(String(localized: "Streams: \(model.configuration.parallelStreams)")).monospacedDigit()
-                    }
-                    .fixedSize()
-                    .help(String(localized: "Number of parallel connections (iperf3 -P)"))
                     Spacer()
                     startButton
                 }
 
-                if model.configuration.transport == .udp {
+                if model.showsIPerfOptions && model.configuration.transport == .udp {
                     HStack {
                         Text(String(localized: "UDP target bandwidth"))
                         TextField("", value: $model.configuration.udpBandwidthMbps, format: .number)
@@ -243,7 +285,7 @@ struct SpeedTestConfigurationCard: View {
                     }
                 }
 
-                if showAdvanced {
+                if showAdvanced && model.showsIPerfOptions {
                     advancedOptions
                         .transition(.opacity.combined(with: .move(edge: .top)))
                 }

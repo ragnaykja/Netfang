@@ -87,6 +87,9 @@ final class AppEnvironment {
     let fileTransfer: FileTransferServicing
     let networkInfo: NetworkInfoProviding
     let discovery: DeviceDiscovering
+    let sshThroughput: SSHThroughputTesting
+    let httpThroughput: HTTPThroughputTesting
+    let methodDetector: ThroughputMethodDetecting
 
     private(set) var network: NetworkSnapshot = .empty
     var selection: SidebarItem? = .dashboard
@@ -112,7 +115,10 @@ final class AppEnvironment {
         latency: LatencyProbing = LatencyService(),
         fileTransfer: FileTransferServicing = FileTransferService(),
         networkInfo: NetworkInfoProviding = SystemNetworkInfoProvider(),
-        discovery: DeviceDiscovering? = nil
+        discovery: DeviceDiscovering? = nil,
+        sshThroughput: SSHThroughputTesting = SSHThroughputService(),
+        httpThroughput: HTTPThroughputTesting = HTTPThroughputService(),
+        methodDetector: ThroughputMethodDetecting? = nil
     ) {
         self.settings = settings
         self.store = MeasurementStore(context: modelContext)
@@ -123,6 +129,9 @@ final class AppEnvironment {
         self.fileTransfer = fileTransfer
         self.networkInfo = networkInfo
         self.discovery = discovery ?? DiscoveryService(latency: latency)
+        self.sshThroughput = sshThroughput
+        self.httpThroughput = httpThroughput
+        self.methodDetector = methodDetector ?? ThroughputMethodDetector(probe: iperfProbe)
     }
 
     /// Starts observing network changes (NWPathMonitor) and keeps `network` current.

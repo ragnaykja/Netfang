@@ -87,9 +87,9 @@ struct CompareView: View {
                         }
                         Spacer()
                     }
-                    if records.contains(where: { $0.kind == .fileTransfer }) && records.contains(where: { $0.kind == .iperf }) {
+                    if Set(records.map(\.kind)).count > 1 {
                         MessageBanner(style: .warning, title: String(localized: "Different measurement methods"),
-                                      message: String(localized: "SMB file transfers include storage and protocol effects; iPerf3 measures the pure network throughput."))
+                                      message: String(localized: "iPerf3 measures the pure network throughput. SSH additionally depends on the encryption performance of both devices, HTTP on the web server, and SMB file transfers on storage and protocol – compare such results with care."))
                     }
                     chart
                         .frame(height: 340)

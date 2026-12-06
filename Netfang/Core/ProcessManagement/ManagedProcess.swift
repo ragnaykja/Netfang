@@ -199,18 +199,26 @@ final class ManagedProcess: @unchecked Sendable, Identifiable {
     }
 }
 
+/// A child process that can be stopped when the app quits.
+protocol TerminableProcess: AnyObject, Sendable {
+    var id: UUID { get }
+    func killImmediately()
+}
+
+extension ManagedProcess: TerminableProcess {}
+
 /// Keeps track of all running child processes so none survive the app.
 final class ProcessRegistry: @unchecked Sendable {
     static let shared = ProcessRegistry()
 
     private let lock = NSLock()
-    private var processes: [UUID: ManagedProcess] = [:]
+    private var processes: [UUID: any TerminableProcess] = [:]
 
-    func register(_ process: ManagedProcess) {
+    func register(_ process: any TerminableProcess) {
         lock.withLock { processes[process.id] = process }
     }
 
-    func unregister(_ process: ManagedProcess) {
+    func unregister(_ process: any TerminableProcess) {
         _ = lock.withLock { processes.removeValue(forKey: process.id) }
     }
 

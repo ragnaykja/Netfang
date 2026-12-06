@@ -55,7 +55,13 @@ struct ThroughputChart: View {
         return unit.resolved(for: maxValue, preferBytes: preferBytes)
     }
 
-    private var lastTime: Double { points.last?.t ?? 0 }
+    /// Series may be stored one after another (e.g. write then read with their own time axis),
+    /// so the end of the chart is the largest time, not the last point.
+    private var lastTime: Double { points.map(\.t).max() ?? 0 }
+
+    private var axisTitle: String {
+        kind == .fileTransfer ? String(localized: "Time within the phase") : xAxisTitle
+    }
 
     var body: some View {
         let unit = resolvedUnit
@@ -124,7 +130,7 @@ struct ThroughputChart: View {
         }
         .chartForegroundStyleScale(domain: seriesDomain, range: seriesColors)
         .chartYScale(domain: 0...yMax)
-        .chartXAxisLabel(xAxisTitle, alignment: .trailing)
+        .chartXAxisLabel(axisTitle, alignment: .trailing)
         .chartYAxisLabel(unit.symbol)
         .chartXAxis {
             AxisMarks(values: .automatic(desiredCount: 8)) { value in
@@ -205,16 +211,25 @@ struct ThroughputChart: View {
         points.min { abs($0.t - time) < abs($1.t - time) }
     }
 
+    /// Nearest sample of every visible series – the series may not share timestamps.
+    private func nearestValues(to time: Double) -> [(series: ThroughputSeries, point: ThroughputPoint)] {
+        series.compactMap { s in
+            points.filter { $0.value(for: s) != nil }
+                .min { abs($0.t - time) < abs($1.t - time) }
+                .map { (s, $0) }
+        }
+    }
+
     @ViewBuilder
     private func tooltip(for point: ThroughputPoint, unit: ThroughputUnit) -> some View {
         VStack(alignment: .leading, spacing: 3) {
             Text(Formatters.clock(point.t))
                 .font(.caption.weight(.semibold))
-            ForEach(series) { s in
-                if let value = point.value(for: s) {
+            ForEach(nearestValues(to: point.t), id: \.series) { entry in
+                if let value = entry.point.value(for: entry.series), abs(entry.point.t - point.t) <= max(entry.point.duration, 0.5) * 1.5 {
                     HStack(spacing: 4) {
-                        Circle().fill(Theme.color(for: s)).frame(width: 7, height: 7)
-                        Text("\(s.title(for: kind)): \(Formatters.throughput(value, unit: unit))")
+                        Circle().fill(Theme.color(for: entry.series)).frame(width: 7, height: 7)
+                        Text("\(entry.series.title(for: kind)): \(Formatters.throughput(value, unit: unit))")
                     }
                     .font(.caption)
                 }

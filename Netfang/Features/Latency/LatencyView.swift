@@ -19,6 +19,7 @@ struct LatencyView: View {
             } content: {
                 VStack(alignment: .leading, spacing: 12) {
                     TargetPicker(selectedDeviceID: $model.selectedDeviceID, adHocHost: $model.adHocHost, devices: devices)
+                        .disabled(model.isRunning)
                     HStack(spacing: 16) {
                         Picker(String(localized: "Method"), selection: $model.method) {
                             ForEach(PingMethod.allCases) { Text($0.title).tag($0) }
@@ -60,6 +61,11 @@ struct LatencyView: View {
                     }
                     if model.method == .tcp {
                         Text(String(localized: "TCP mode measures the duration of the TCP handshake. A refused connection also counts as an answer. Useful if the target blocks ICMP."))
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+                    }
+                    if model.isRunning {
+                        Text(String(localized: "Method, interval and port can be changed during the measurement and apply immediately. To measure another target, stop the measurement first."))
                             .font(.caption)
                             .foregroundStyle(.secondary)
                     }

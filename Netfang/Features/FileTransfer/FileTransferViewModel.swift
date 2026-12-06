@@ -20,6 +20,8 @@ final class FileTransferViewModel {
     private(set) var iteration = 0
     private(set) var progress: FileTransferProgress?
     private(set) var points: [ThroughputPoint] = []
+    @ObservationIgnored private var phaseOffsets: [FileTransferPhase: Double] = [:]
+    @ObservationIgnored private var totalTestTime: TimeInterval = 0
     private(set) var results: [FileTransferPhaseResult] = []
     private(set) var removedFiles: Int?
     private(set) var errorMessage: String?
@@ -97,6 +99,8 @@ final class FileTransferViewModel {
         wasCancelled = false
         errorMessage = nil
         points = []
+        phaseOffsets = [:]
+        totalTestTime = 0
         results = []
         removedFiles = nil
         progress = nil
@@ -135,16 +139,22 @@ final class FileTransferViewModel {
             if iteration > 0 { self.iteration = iteration }
         case .progress(let progress):
             self.progress = progress
+            totalTestTime = max(totalTestTime, progress.testTime)
+            // Write and read share one time axis that starts at 0 for each phase, so both curves
+            // lie on top of each other and can be compared directly. Repetitions continue the
+            // curve of their phase.
+            let t = (phaseOffsets[progress.phase] ?? 0) + progress.elapsed
             switch progress.phase {
             case .write:
-                points.append(ThroughputPoint(t: progress.testTime, duration: 0.25, uploadBps: progress.currentBps))
+                points.append(ThroughputPoint(t: t, duration: 0.25, uploadBps: progress.currentBps))
             case .read:
-                points.append(ThroughputPoint(t: progress.testTime, duration: 0.25, downloadBps: progress.currentBps))
+                points.append(ThroughputPoint(t: t, duration: 0.25, downloadBps: progress.currentBps))
             case .preparing, .cleanup:
                 break
             }
         case .phaseFinished(let result):
             results.append(result)
+            phaseOffsets[result.phase, default: 0] += result.seconds
         case .cleanupFinished(let removed):
             removedFiles = removed
         case .note:
@@ -181,7 +191,7 @@ final class FileTransferViewModel {
         record.methodDescription = "\(configuration.mode.title) · \(Formatters.bytes(configuration.fileSizeBytes)) × \(configuration.repetitions)"
         record.parametersJSON = configuration.jsonString
         record.status = status
-        record.duration = points.last?.t ?? 0
+        record.duration = totalTestTime
         record.avgUploadBps = averageBps(for: .write)
         record.avgDownloadBps = averageBps(for: .read)
         record.avgBps = record.avgDownloadBps ?? record.avgUploadBps

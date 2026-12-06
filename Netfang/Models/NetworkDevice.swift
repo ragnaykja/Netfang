@@ -32,6 +32,10 @@ final class NetworkDevice {
     var lastIperfCheck: Date?
     var lastMeasurementAt: Date?
     var lastMeasurementSummary: String?
+    /// SSH user name for SSH speed tests (the password lives in the keychain).
+    var sshUser: String?
+    /// Download link for HTTP speed tests.
+    var httpTestURL: String?
 
     init(
         name: String,

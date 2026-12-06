@@ -129,6 +129,8 @@ enum ConnectionType: String, Codable, CaseIterable, Sendable {
 
 enum MeasurementKind: String, Codable, CaseIterable, Identifiable, Sendable {
     case iperf
+    case sshTransfer
+    case httpDownload
     case fileTransfer
     case latency
     case monitoring
@@ -138,6 +140,8 @@ enum MeasurementKind: String, Codable, CaseIterable, Identifiable, Sendable {
     var title: String {
         switch self {
         case .iperf: String(localized: "iPerf3 speed test")
+        case .sshTransfer: String(localized: "SSH speed test")
+        case .httpDownload: String(localized: "HTTP download test")
         case .fileTransfer: String(localized: "SMB file transfer")
         case .latency: String(localized: "Latency measurement")
         case .monitoring: String(localized: "Long-term monitoring")
@@ -147,6 +151,8 @@ enum MeasurementKind: String, Codable, CaseIterable, Identifiable, Sendable {
     var symbolName: String {
         switch self {
         case .iperf: "speedometer"
+        case .sshTransfer: "terminal"
+        case .httpDownload: "globe"
         case .fileTransfer: "externaldrive.connected.to.line.below"
         case .latency: "waveform.path.ecg"
         case .monitoring: "chart.xyaxis.line"

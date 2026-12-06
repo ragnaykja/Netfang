@@ -6,7 +6,7 @@ struct DashboardView: View {
     @Environment(AppEnvironment.self) private var environment
     @Environment(AppSettings.self) private var settings
     @Query(sort: \NetworkDevice.name) private var devices: [NetworkDevice]
-    @Query(filter: #Predicate<MeasurementRecord> { $0.kindRaw == "iperf" }, sort: \MeasurementRecord.date, order: .reverse)
+    @Query(filter: #Predicate<MeasurementRecord> { $0.kindRaw == "iperf" || $0.kindRaw == "sshTransfer" || $0.kindRaw == "httpDownload" }, sort: \MeasurementRecord.date, order: .reverse)
     private var speedTests: [MeasurementRecord]
 
     @State private var latencyPoints: [LatencyPoint] = []
@@ -24,6 +24,7 @@ struct DashboardView: View {
     var body: some View {
         PageScrollView {
             overviewTiles
+            quickSpeedCard
             LazyVGrid(columns: [GridItem(.flexible(), spacing: Theme.spacing, alignment: .top), GridItem(.flexible(), spacing: Theme.spacing, alignment: .top)], spacing: Theme.spacing) {
                 connectionCard
                 if network.primary?.connectionType == .wifi || network.wifi != nil {
@@ -96,7 +97,7 @@ struct DashboardView: View {
                 unit: speed.unit,
                 symbol: "speedometer",
                 tint: Theme.download,
-                footnote: recent.isEmpty ? String(localized: "No tests yet") : String(localized: "Last \(recent.count) iPerf3 tests"),
+                footnote: recent.isEmpty ? String(localized: "No tests yet") : String(localized: "Last \(recent.count) speed tests"),
                 isPlaceholder: averageDownload == nil && averageUpload == nil
             )
             MetricTile(
@@ -204,6 +205,73 @@ struct DashboardView: View {
                 Text(String(localized: "Connected via cable – Wi-Fi values such as signal strength, band and channel do not apply."))
                     .font(.caption)
                     .foregroundStyle(.secondary)
+            }
+        }
+    }
+
+    // MARK: Quick speed test
+
+    private struct QuickTarget: Identifiable {
+        var id: String { host }
+        var deviceID: UUID?
+        var title: String
+        var host: String
+        var symbol: String
+    }
+
+    /// Router plus NAS-like devices – the typical "how fast is my network?" targets.
+    private var quickTargets: [QuickTarget] {
+        var targets: [QuickTarget] = []
+        if let gateway = network.gatewayIPv4 {
+            targets.append(QuickTarget(deviceID: gatewayDevice?.id, title: String(localized: "Router"), host: gateway, symbol: "wifi.router"))
+        }
+        let candidates = devices.filter { device in
+            device.address != network.gatewayIPv4
+                && ([.nas, .raspberryPi].contains(device.deviceType) || device.isFavorite)
+        }
+        for device in candidates.prefix(4) where !device.address.isEmpty {
+            targets.append(QuickTarget(deviceID: device.id, title: device.name, host: device.address, symbol: device.symbolName))
+        }
+        return targets
+    }
+
+    private var quickSpeedCard: some View {
+        Card(String(localized: "How fast is my network?"), symbol: "speedometer") {
+            EmptyView()
+        } content: {
+            VStack(alignment: .leading, spacing: 10) {
+                Text(String(localized: "Measures the real throughput between this Mac and a device. Netfang finds out by itself whether iPerf3, SSH or a web server can be used."))
+                    .font(.callout)
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+                if quickTargets.isEmpty {
+                    Text(String(localized: "No router or NAS found yet – search for devices or enter an address in the speed test."))
+                        .font(.callout)
+                }
+                HStack(spacing: 10) {
+                    ForEach(quickTargets) { target in
+                        Button {
+                            environment.speedTest.quickTest(deviceID: target.deviceID, host: target.host)
+                            environment.selection = .speedTest
+                        } label: {
+                            Label {
+                                VStack(alignment: .leading, spacing: 1) {
+                                    Text(String(localized: "Test \(target.title)"))
+                                    Text(target.host).font(.caption).foregroundStyle(.secondary).monospaced()
+                                }
+                            } icon: {
+                                Image(systemName: target.symbol)
+                            }
+                            .padding(.vertical, 2)
+                        }
+                        .controlSize(.large)
+                        .disabled(environment.speedTest.isBusy)
+                    }
+                    Button(String(localized: "Other device …")) {
+                        environment.navigate(to: .speedTest, device: target?.id)
+                    }
+                    .controlSize(.large)
+                }
             }
         }
     }

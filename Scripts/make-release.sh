@@ -28,7 +28,9 @@ fi
 
 # 2. App
 echo "==> Building Netfang (Release)"
-set -- -project Netfang.xcodeproj -scheme Netfang -configuration Release -derivedDataPath "$DERIVED" ARCHS=arm64
+# Strip symbols: an unstripped binary contains the absolute source paths of the build machine.
+set -- -project Netfang.xcodeproj -scheme Netfang -configuration Release -derivedDataPath "$DERIVED" ARCHS=arm64 \
+  DEPLOYMENT_POSTPROCESSING=YES STRIP_INSTALLED_PRODUCT=YES STRIP_STYLE=all
 if [ -n "${NETFANG_SIGN_IDENTITY:-}" ]; then
   set -- "$@" CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="$NETFANG_SIGN_IDENTITY" \
     DEVELOPMENT_TEAM="${NETFANG_TEAM_ID:-}" OTHER_CODE_SIGN_FLAGS="--timestamp"
@@ -39,6 +41,13 @@ APP="$DERIVED/Build/Products/Release/Netfang.app"
 [ -d "$APP" ] || { echo "error: build failed" >&2; exit 1; }
 [ -x "$APP/Contents/Helpers/iperf3" ] || { echo "error: iperf3 was not embedded" >&2; exit 1; }
 codesign --verify --deep --strict "$APP"
+
+# Nothing from the build machine may end up in the release (user name, folder names).
+if grep -rlaF "$HOME" "$APP" >/dev/null 2>&1; then
+  echo "error: the app contains paths of this Mac ($HOME):" >&2
+  grep -rlaF "$HOME" "$APP" >&2
+  exit 1
+fi
 
 VERSION="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Contents/Info.plist")"
 DMG="$BUILD/Netfang-$VERSION.dmg"

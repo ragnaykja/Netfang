@@ -141,6 +141,16 @@
         }
       }
     },
+    "%@ has a web server but no iPerf3 server and no SSH. Enter the link to a large file on the device (at least 100 MB, e.g. a video in a shared folder) and start again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ hat einen Webserver, aber keinen iPerf3-Server und kein SSH. Gib den Link zu einer großen Datei auf dem Gerät ein (mindestens 100 MB, z. B. ein Video in einem freigegebenen Ordner) und starte erneut."
+          }
+        }
+      }
+    },
     "%@ in %@ s": {
       "localizations": {
         "de": {
@@ -153,6 +163,16 @@
           "stringUnit": {
             "state": "new",
             "value": "%1$@ in %2$@ s"
+          }
+        }
+      }
+    },
+    "%@ offers no service that can be used to measure the speed (no iPerf3 server, no SSH, no web server). Many routers do not offer this. You can set up iPerf3 on the device (setup assistant), enable SSH in the device settings, or measure against another device – for example a second Mac with Netfang's iPerf3 server.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ bietet keinen Dienst, mit dem sich die Geschwindigkeit messen lässt (kein iPerf3-Server, kein SSH, kein Webserver). Viele Router bieten das nicht an. Du kannst iPerf3 auf dem Gerät einrichten (Einrichtungsassistent), SSH in den Geräteeinstellungen aktivieren oder gegen ein anderes Gerät messen – zum Beispiel einen zweiten Mac mit dem iPerf3-Server von Netfang."
           }
         }
       }
@@ -214,17 +234,6 @@
           "stringUnit": {
             "state": "new",
             "value": "%1$@ · %2$@ · %3$lld×"
-          }
-        }
-      },
-      "shouldTranslate": false
-    },
-    "%@ · %@:%lld": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "new",
-            "value": "%1$@ · %2$@:%3$lld"
           }
         }
       },
@@ -973,6 +982,16 @@
         }
       }
     },
+    "Check again": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erneut prüfen"
+          }
+        }
+      }
+    },
     "Check all": {
       "localizations": {
         "de": {
@@ -1023,12 +1042,52 @@
         }
       }
     },
+    "Checking the download link …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download-Link wird geprüft …"
+          }
+        }
+      }
+    },
+    "Checking the target device …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zielgerät wird geprüft …"
+          }
+        }
+      }
+    },
+    "Checking which methods the device offers …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prüfe, welche Messarten das Gerät anbietet …"
+          }
+        }
+      }
+    },
     "Choose": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Auswählen"
+          }
+        }
+      }
+    },
+    "Choose a device – Netfang then checks how the speed can be measured.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle ein Gerät – Netfang prüft dann, wie sich die Geschwindigkeit messen lässt."
           }
         }
       }
@@ -1043,12 +1102,12 @@
         }
       }
     },
-    "Choose a target device with a running iPerf3 server and start the test. Values appear in real time.": {
+    "Choose a target device and start the test. Netfang picks a suitable method automatically; values appear in real time.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wähle ein Zielgerät mit laufendem iPerf3-Server und starte den Test. Die Werte erscheinen in Echtzeit."
+            "value": "Wähle ein Zielgerät und starte den Test. Netfang wählt automatisch eine passende Messart; die Werte erscheinen in Echtzeit."
           }
         }
       }
@@ -1693,6 +1752,16 @@
         }
       }
     },
+    "Download failed: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download fehlgeschlagen: %@"
+          }
+        }
+      }
+    },
     "Download from this Mac": {
       "localizations": {
         "de": {
@@ -1703,12 +1772,32 @@
         }
       }
     },
+    "Download link": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download-Link"
+          }
+        }
+      }
+    },
     "Download the official Windows build of iperf3 (linked from iperf.fr / github.com/esnet/iperf) or install it with winget or Chocolatey:": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Lade den offiziellen Windows-Build von iperf3 herunter (verlinkt auf iperf.fr / github.com/esnet/iperf) oder installiere ihn mit winget oder Chocolatey:"
+          }
+        }
+      }
+    },
+    "Downloads a large file from a web server on the device. Measures the download direction only.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lädt eine große Datei vom Webserver des Geräts. Misst nur die Download-Richtung."
           }
         }
       }
@@ -1993,6 +2082,16 @@
         }
       }
     },
+    "File size %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dateigröße %@"
+          }
+        }
+      }
+    },
     "File transfer · %@": {
       "localizations": {
         "de": {
@@ -2103,6 +2202,36 @@
         }
       }
     },
+    "HTTP can only measure the download direction.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTTP kann nur die Download-Richtung messen."
+          }
+        }
+      }
+    },
+    "HTTP download": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTTP-Download"
+          }
+        }
+      }
+    },
+    "HTTP download test": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HTTP-Downloadtest"
+          }
+        }
+      }
+    },
     "Hidden by macOS (location permission)": {
       "localizations": {
         "de": {
@@ -2129,6 +2258,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hostname"
+          }
+        }
+      }
+    },
+    "How fast is my network?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wie schnell ist mein Netzwerk?"
           }
         }
       }
@@ -2489,12 +2628,12 @@
         }
       }
     },
-    "Last %lld iPerf3 tests": {
+    "Last %lld speed tests": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Letzte %lld iPerf3-Tests"
+            "value": "Letzte %lld Speedtests"
           }
         }
       }
@@ -2715,12 +2854,32 @@
         }
       }
     },
+    "Link": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link"
+          }
+        }
+      }
+    },
     "Link speed": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Link-Geschwindigkeit"
+          }
+        }
+      }
+    },
+    "Link to a large file on the device (at least 100 MB, ideally a video or ZIP file), e.g. from a shared folder or media server. The file is only read and discarded, nothing is saved. Measures the download direction only.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link zu einer großen Datei auf dem Gerät (mindestens 100 MB, am besten ein Video oder eine ZIP-Datei), z. B. aus einem freigegebenen Ordner oder Medienserver. Die Datei wird nur gelesen und verworfen, es wird nichts gespeichert. Misst nur die Download-Richtung."
           }
         }
       }
@@ -2761,6 +2920,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lokales Volume"
+          }
+        }
+      }
+    },
+    "Logging in via SSH …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anmeldung per SSH …"
           }
         }
       }
@@ -3067,6 +3236,16 @@
         }
       }
     },
+    "Measures the real throughput between this Mac and a device. Netfang finds out by itself whether iPerf3, SSH or a web server can be used.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Misst den tatsächlichen Durchsatz zwischen diesem Mac und einem Gerät. Netfang findet selbst heraus, ob iPerf3, SSH oder ein Webserver genutzt werden kann."
+          }
+        }
+      }
+    },
     "Media device": {
       "localizations": {
         "de": {
@@ -3083,6 +3262,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Methode"
+          }
+        }
+      }
+    },
+    "Method, interval and port can be changed during the measurement and apply immediately. To measure another target, stop the measurement first.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messart, Intervall und Port können während der Messung geändert werden und gelten sofort. Um ein anderes Ziel zu messen, beende zuerst die Messung."
           }
         }
       }
@@ -3209,6 +3398,16 @@
         }
       }
     },
+    "Most precise method. Requires an iPerf3 server on the device.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Genaueste Messart. Benötigt einen iPerf3-Server auf dem Gerät."
+          }
+        }
+      }
+    },
     "Moving average": {
       "localizations": {
         "de": {
@@ -3282,6 +3481,16 @@
     "Netfang": {
       "shouldTranslate": false
     },
+    "Netfang checks which services the device offers and picks the best way to measure.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netfang prüft, welche Dienste das Gerät anbietet, und wählt den besten Messweg."
+          }
+        }
+      }
+    },
     "Netfang comparison – %@": {
       "localizations": {
         "de": {
@@ -3298,6 +3507,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Netfang-Langzeitmessung"
+          }
+        }
+      }
+    },
+    "Netfang only runs \"cat\" on the device to send and receive test data – nothing is installed or changed. SSH must be enabled on the device (Synology: Control Panel ▸ Terminal & SNMP; QNAP: Control Panel ▸ Network & File Services ▸ Telnet/SSH; Raspberry Pi: raspi-config ▸ Interface Options ▸ SSH).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netfang führt auf dem Gerät nur „cat“ aus, um Testdaten zu senden und zu empfangen – es wird nichts installiert oder verändert. SSH muss auf dem Gerät aktiviert sein (Synology: Systemsteuerung ▸ Terminal & SNMP; QNAP: Systemsteuerung ▸ Netzwerk- & Dateidienste ▸ Telnet/SSH; Raspberry Pi: raspi-config ▸ Interface Options ▸ SSH)."
           }
         }
       }
@@ -3532,6 +3751,16 @@
         }
       }
     },
+    "No iPerf3 server found on the device.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein iPerf3-Server auf dem Gerät gefunden."
+          }
+        }
+      }
+    },
     "No iPerf3 server is running on %@:%@. Start iperf3 in server mode on the target device (iperf3 -s) – the setup assistant shows how.": {
       "localizations": {
         "de": {
@@ -3588,6 +3817,16 @@
         }
       }
     },
+    "No router or NAS found yet – search for devices or enter an address in the speed test.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch kein Router oder NAS gefunden – suche nach Geräten oder gib im Speedtest eine Adresse ein."
+          }
+        }
+      }
+    },
     "No speed tests yet.": {
       "localizations": {
         "de": {
@@ -3614,6 +3853,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Noch keine Tests"
+          }
+        }
+      }
+    },
+    "No usable service found. Many routers offer none – the setup assistant shows how to start an iPerf3 server on a device.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein nutzbarer Dienst gefunden. Viele Router bieten keinen an – der Einrichtungsassistent zeigt, wie man auf einem Gerät einen iPerf3-Server startet."
+          }
+        }
+      }
+    },
+    "No web server found on the device.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Webserver auf dem Gerät gefunden."
           }
         }
       }
@@ -3754,6 +4013,26 @@
         }
       }
     },
+    "Only a web server was found – enter the link to a large file on the device. The web interface of a router usually offers no such file; then this device cannot be measured.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nur ein Webserver gefunden – gib den Link zu einer großen Datei auf dem Gerät ein. Die Weboberfläche eines Routers bietet meist keine solche Datei; dann lässt sich dieses Gerät nicht messen."
+          }
+        }
+      }
+    },
+    "Only available for saved devices.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nur für gespeicherte Geräte verfügbar."
+          }
+        }
+      }
+    },
     "Only small probe packets are sent here – the network is practically not loaded. Active bandwidth measurements (speed test, long-term monitoring with iPerf3) put additional load on the network.": {
       "localizations": {
         "de": {
@@ -3844,6 +4123,16 @@
         }
       }
     },
+    "Other device …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anderes Gerät …"
+          }
+        }
+      }
+    },
     "Overview": {
       "localizations": {
         "de": {
@@ -3924,6 +4213,26 @@
         }
       }
     },
+    "Password": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passwort"
+          }
+        }
+      }
+    },
+    "Password (optional with SSH key)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passwort (optional mit SSH-Schlüssel)"
+          }
+        }
+      }
+    },
     "Pause display": {
       "localizations": {
         "de": {
@@ -3990,6 +4299,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bitte wähle ein Zielgerät."
+          }
+        }
+      }
+    },
+    "Please enter a complete link, e.g. http://nas.local/test.bin": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitte gib einen vollständigen Link ein, z. B. http://nas.local/test.bin"
+          }
+        }
+      }
+    },
+    "Please enter the SSH user name of the device (and the password if no SSH key is set up).": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitte gib den SSH-Benutzernamen des Geräts ein (und das Passwort, falls kein SSH-Schlüssel eingerichtet ist)."
           }
         }
       }
@@ -4280,6 +4609,36 @@
         }
       }
     },
+    "Remember in keychain": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Im Schlüsselbund merken"
+          }
+        }
+      }
+    },
+    "Remote system": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gegenstelle"
+          }
+        }
+      }
+    },
+    "Remote system: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gegenstelle: %@"
+          }
+        }
+      }
+    },
     "Remove": {
       "localizations": {
         "de": {
@@ -4456,22 +4815,82 @@
         }
       }
     },
-    "SMB file transfers include storage and protocol effects; iPerf3 measures the pure network throughput.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "SMB-Dateiübertragungen enthalten Speicher- und Protokolleffekte; iPerf3 misst den reinen Netzwerkdurchsatz."
-          }
-        }
-      }
-    },
     "SMB signing/encryption, the disks of the NAS and the CPU of both sides influence the result.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "SMB-Signierung/-Verschlüsselung, die Laufwerke des NAS und die CPU beider Seiten beeinflussen das Ergebnis."
+          }
+        }
+      }
+    },
+    "SSH encrypts the data. On slow devices the encryption can limit the result below the network speed – iPerf3 measures without this overhead.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH verschlüsselt die Daten. Auf langsamen Geräten kann die Verschlüsselung das Ergebnis unter die Netzwerkgeschwindigkeit drücken – iPerf3 misst ohne diesen Aufwand."
+          }
+        }
+      }
+    },
+    "SSH failed: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH fehlgeschlagen: %@"
+          }
+        }
+      }
+    },
+    "SSH found – the test uses the SSH login of the device. Enter user name and password below.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH gefunden – der Test nutzt den SSH-Zugang des Geräts. Gib unten Benutzername und Passwort ein."
+          }
+        }
+      }
+    },
+    "SSH is not enabled on the device (port refused). Enable SSH in the device settings, e.g. on a Synology NAS under Control Panel ▸ Terminal & SNMP.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH ist auf dem Gerät nicht aktiviert (Port abgelehnt). Aktiviere SSH in den Geräteeinstellungen, z. B. beim Synology-NAS unter Systemsteuerung ▸ Terminal & SNMP."
+          }
+        }
+      }
+    },
+    "SSH is not enabled on the device.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH ist auf dem Gerät nicht aktiviert."
+          }
+        }
+      }
+    },
+    "SSH login": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH-Anmeldung"
+          }
+        }
+      }
+    },
+    "SSH speed test": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH-Speedtest"
           }
         }
       }
@@ -4758,6 +5177,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Einstellungen"
+          }
+        }
+      }
+    },
+    "Settings changed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen geändert"
           }
         }
       }
@@ -5202,6 +5631,16 @@
         }
       }
     },
+    "Stores the password in the macOS keychain of this Mac.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speichert das Passwort im macOS-Schlüsselbund dieses Macs."
+          }
+        }
+      }
+    },
     "Streams: %lld": {
       "localizations": {
         "de": {
@@ -5372,6 +5811,16 @@
         }
       }
     },
+    "Test %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ testen"
+          }
+        }
+      }
+    },
     "Test data is random and therefore practically incompressible; every block is unique (no deduplication).": {
       "localizations": {
         "de": {
@@ -5418,6 +5867,36 @@
         }
       }
     },
+    "The SSH connection timed out.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeitüberschreitung bei der SSH-Verbindung."
+          }
+        }
+      }
+    },
+    "The SSH key of the device has changed since the last connection. If you did not reinstall the device, the connection may have been tampered with. Netfang does not connect in this case.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der SSH-Schlüssel des Geräts hat sich seit der letzten Verbindung geändert. Wenn du das Gerät nicht neu installiert hast, wurde die Verbindung möglicherweise manipuliert. Netfang verbindet sich in diesem Fall nicht."
+          }
+        }
+      }
+    },
+    "The SSH login was rejected. Check user name and password.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die SSH-Anmeldung wurde abgelehnt. Prüfe Benutzername und Passwort."
+          }
+        }
+      }
+    },
     "The address %@ could not be resolved.": {
       "localizations": {
         "de": {
@@ -5428,12 +5907,52 @@
         }
       }
     },
+    "The certificate of the web server is not trusted. Self-signed certificates are only accepted for devices in the local network.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Zertifikat des Webservers ist nicht vertrauenswürdig. Selbst signierte Zertifikate werden nur bei Geräten im lokalen Netzwerk akzeptiert."
+          }
+        }
+      }
+    },
+    "The device could not be reached via SSH: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Gerät ist per SSH nicht erreichbar: %@"
+          }
+        }
+      }
+    },
+    "The device does not provide a Unix shell (e.g. Windows). Use iPerf3 for this device instead. Details: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Gerät bietet keine Unix-Shell (z. B. Windows). Nutze für dieses Gerät stattdessen iPerf3. Details: %@"
+          }
+        }
+      }
+    },
     "The duration must be between 1 second and 24 hours.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Die Dauer muss zwischen 1 Sekunde und 24 Stunden liegen."
+          }
+        }
+      }
+    },
+    "The file is small – it is downloaded repeatedly, and the time between the downloads can make the result a little lower than the real speed. A file of at least 100 MB is recommended.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Datei ist klein – sie wird mehrfach geladen, und die Pausen zwischen den Downloads können das Ergebnis etwas unter die tatsächliche Geschwindigkeit drücken. Empfohlen wird eine Datei ab 100 MB."
           }
         }
       }
@@ -5598,6 +6117,42 @@
         }
       }
     },
+    "The web server answered with status %lld (%@). Check the link.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Webserver hat mit Status %lld (%@) geantwortet. Prüfe den Link."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "The web server answered with status %1$lld (%2$@). Check the link."
+          }
+        }
+      }
+    },
+    "The web server compresses the file (%@). The result would be wrong – please use a file that is already compressed, e.g. a video or ZIP file.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Webserver komprimiert die Datei (%@). Das Ergebnis wäre falsch – bitte nutze eine bereits komprimierte Datei, z. B. ein Video oder eine ZIP-Datei."
+          }
+        }
+      }
+    },
+    "The web server requires a login. Add user name and password to the link: http://user:password@nas.local/file": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Webserver verlangt eine Anmeldung. Ergänze Benutzername und Passwort im Link: http://benutzer:passwort@nas.local/datei"
+          }
+        }
+      }
+    },
     "This cannot be undone.": {
       "localizations": {
         "de": {
@@ -5664,6 +6219,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zeit"
+          }
+        }
+      }
+    },
+    "Time within the phase": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeit innerhalb der Phase"
           }
         }
       }
@@ -5868,6 +6433,26 @@
         }
       }
     },
+    "User name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Benutzername"
+          }
+        }
+      }
+    },
+    "Uses the SSH login of the device – nothing needs to be installed. Works with most NAS, Raspberry Pi, Linux computers and Macs.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nutzt den SSH-Zugang des Geräts – es muss nichts installiert werden. Funktioniert mit den meisten NAS, Raspberry Pi, Linux-Rechnern und Macs."
+          }
+        }
+      }
+    },
     "Vendor": {
       "localizations": {
         "de": {
@@ -5914,6 +6499,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Warte auf den ersten Messwert …"
+          }
+        }
+      }
+    },
+    "Web server": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Webserver"
+          }
+        }
+      }
+    },
+    "Web server: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Webserver: %@"
           }
         }
       }
@@ -6058,6 +6663,16 @@
         }
       }
     },
+    "e.g. admin or pi": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "z. B. admin oder pi"
+          }
+        }
+      }
+    },
     "every": {
       "localizations": {
         "de": {
@@ -6067,6 +6682,9 @@
           }
         }
       }
+    },
+    "http://nas.local/video.mp4": {
+      "shouldTranslate": false
     },
     "iPerf3": {
       "shouldTranslate": false
@@ -6090,6 +6708,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "iPerf3 alle %@"
+          }
+        }
+      }
+    },
+    "iPerf3 measures the pure network throughput. SSH additionally depends on the encryption performance of both devices, HTTP on the web server, and SMB file transfers on storage and protocol – compare such results with care.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPerf3 misst den reinen Netzwerkdurchsatz. SSH hängt zusätzlich von der Verschlüsselungsleistung beider Geräte ab, HTTP vom Webserver und SMB-Dateiübertragungen von Speicher und Protokoll – solche Ergebnisse nur mit Vorsicht vergleichen."
           }
         }
       }
@@ -6130,6 +6758,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "iPerf3-Server belegt"
+          }
+        }
+      }
+    },
+    "iPerf3 server found – the most precise method is used.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPerf3-Server gefunden – die genaueste Messart wird verwendet."
           }
         }
       }
@@ -6284,6 +6922,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "nur passiv"
+          }
+        }
+      }
+    },
+    "settings changed during the measurement": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen während der Messung geändert"
           }
         }
       }

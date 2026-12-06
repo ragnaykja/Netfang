@@ -7,9 +7,10 @@ import Observation
 final class LatencyViewModel {
     var selectedDeviceID: UUID?
     var adHocHost = ""
-    var method: PingMethod
-    var interval: Double = 1.0
-    var tcpPort = 443
+    /// Method, interval and port take effect immediately – also while a measurement is running.
+    var method: PingMethod { didSet { if method != oldValue { probeSettingsChanged() } } }
+    var interval: Double = 1.0 { didSet { if interval != oldValue { probeSettingsChanged() } } }
+    var tcpPort = 443 { didSet { if tcpPort != oldValue { probeSettingsChanged() } } }
     var thresholdMs: Double = 50
 
     private(set) var isRunning = false
@@ -24,6 +25,8 @@ final class LatencyViewModel {
     @ObservationIgnored private weak var environment: AppEnvironment?
     @ObservationIgnored private var task: Task<Void, Never>?
     @ObservationIgnored private var activeMethod: PingMethod = .icmp
+    @ObservationIgnored private var restartTask: Task<Void, Never>?
+    @ObservationIgnored private var settingsChangedDuringRun = false
 
     init(environment: AppEnvironment) {
         self.environment = environment
@@ -46,7 +49,7 @@ final class LatencyViewModel {
     }
 
     func start(devices: [NetworkDevice]) {
-        guard !isRunning, let environment else { return }
+        guard !isRunning, environment != nil else { return }
         let target: MeasurementTarget
         if let id = selectedDeviceID, let device = devices.first(where: { $0.id == id }) {
             target = MeasurementTarget(deviceID: id, name: device.name, host: device.address, port: tcpPort)
@@ -66,9 +69,17 @@ final class LatencyViewModel {
         self.target = target
         startDate = .now
         activeMethod = method
+        settingsChangedDuringRun = false
         isRunning = true
         events.append(MonitoringEvent(t: 0, date: .now, kind: .started, message: String(localized: "Monitoring of \(target.name) started (\(method.title))")))
+        startProbing()
+    }
 
+    /// (Re)starts the probe stream with the current settings. Collected data is kept.
+    private func startProbing() {
+        guard let environment, let target else { return }
+        task?.cancel()
+        activeMethod = method
         let stream = environment.latency.monitor(
             host: target.host, method: method, port: tcpPort,
             interval: .milliseconds(Int(interval * 1000)), timeout: .seconds(max(1, interval))
@@ -81,8 +92,32 @@ final class LatencyViewModel {
         }
     }
 
+    /// Applies changed settings to a running measurement. Coalesces quick successive edits
+    /// (e.g. typing a port number) so the probe is restarted only once.
+    private func probeSettingsChanged() {
+        guard isRunning else { return }
+        restartTask?.cancel()
+        restartTask = Task { [weak self] in
+            try? await Task.sleep(for: .milliseconds(400))
+            guard let self, !Task.isCancelled, self.isRunning else { return }
+            self.settingsChangedDuringRun = true
+            let description = self.method == .tcp
+                ? "\(self.method.title) (Port \(self.tcpPort)) · \(Formatters.number(self.interval)) s"
+                : "\(self.method.title) · \(Formatters.number(self.interval)) s"
+            self.events.append(MonitoringEvent(t: self.elapsed, date: .now, kind: .settingsChanged, message: description))
+            self.startProbing()
+        }
+    }
+
+    /// Seconds since the start of the measurement.
+    private var elapsed: TimeInterval {
+        startDate.map { Date().timeIntervalSince($0) } ?? 0
+    }
+
     func stop() {
         guard isRunning else { return }
+        restartTask?.cancel()
+        restartTask = nil
         task?.cancel()
         task = nil
         isRunning = false
@@ -96,8 +131,12 @@ final class LatencyViewModel {
         record.date = startDate ?? .now
         record.targetDeviceID = target.deviceID
         record.apply(context: environment.measurementContext(interfaceName: nil))
-        record.methodDescription = activeMethod == .tcp ? "\(activeMethod.title) (Port \(target.port)) · \(Formatters.number(interval)) s" : "\(activeMethod.title) · \(Formatters.number(interval)) s"
-        record.parametersJSON = "{\"method\":\"\(activeMethod.rawValue)\",\"interval\":\(interval),\"port\":\(target.port)}"
+        var description = activeMethod == .tcp ? "\(activeMethod.title) (Port \(tcpPort)) · \(Formatters.number(interval)) s" : "\(activeMethod.title) · \(Formatters.number(interval)) s"
+        if settingsChangedDuringRun {
+            description += " · " + String(localized: "settings changed during the measurement")
+        }
+        record.methodDescription = description
+        record.parametersJSON = "{\"method\":\"\(activeMethod.rawValue)\",\"interval\":\(interval),\"port\":\(tcpPort),\"settingsChangedDuringRun\":\(settingsChangedDuringRun)}"
         record.duration = duration
         record.latencyAvgMs = stats.average
         record.latencyMinMs = stats.minimum
@@ -112,7 +151,11 @@ final class LatencyViewModel {
         environment.store.noteMeasurement(deviceID: target.deviceID, summary: String(localized: "Ø \(Formatters.milliseconds(stats.average)) latency"))
     }
 
-    private func add(_ point: LatencyPoint) {
+    private func add(_ incoming: LatencyPoint) {
+        // Each probe stream counts from its own start; place samples on the measurement's timeline
+        // so the series continues seamlessly after a settings change.
+        var point = incoming
+        if let startDate { point.t = point.date.timeIntervalSince(startDate) }
         let wasInOutage = accumulator.isInOutage
         let outageStarted = accumulator.add(point)
         points.append(point)
